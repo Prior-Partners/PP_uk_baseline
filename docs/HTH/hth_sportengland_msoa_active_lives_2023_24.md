@@ -7,6 +7,8 @@
 
 <img src="../../maps/hth_sportengland_msoa_active_lives_2023_24.png" alt="Styling preview of hth_sportengland_msoa_active_lives_2023_24" loading="lazy" class="layer-map layer-map--day"><img src="../../maps/night/hth_sportengland_msoa_active_lives_2023_24.png" alt="Styling preview of hth_sportengland_msoa_active_lives_2023_24" loading="lazy" class="layer-map layer-map--night">
 
+Licence: Sport England terms, personal non-commercial use only; not cleared for commercial or client work.
+
 **SOURCE**
 {: .sec-label }
 

@@ -19,13 +19,13 @@ is, how to connect QGIS, and how to use the data on a project. It is kept on the
 (office network or VPN): open the latest *P+P Staff data management handbook* PDF in
 `G:\0_Practice\10_Data management resources\01_Manuals\InDesign\`.
 
-**198 layers across 12 themes.**
+**199 layers across 12 themes.**
 
 <div class="cat-themes" markdown>
 
 | Code | Theme | Typical contents | Layers |
 |---|---|---|---:|
-| **ADM** | [Administrative & Planning Boundaries](ADM/index.md) | Local authority, wards, output areas, built-up areas, postcode boundaries, planning zones, workplace zones | 21 |
+| **ADM** | [Administrative & Planning Boundaries](ADM/index.md) | Local authority, wards, output areas, built-up areas, postcode boundaries, planning zones, workplace zones | 22 |
 | **BLT** | [Built Environment & Land Use](BLT/index.md) | Building footprints, land use classifications, planning applications, retail centres, points of interest | 6 |
 | **COM** | [Community & Social Infrastructure](COM/index.md) | Sports facilities, libraries, community centres, places of worship, cultural venues | 2 |
 | **DEM** | [Demographics & Socio-Economic](DEM/index.md) | Census data (age, ethnicity, religion), deprivation indices, income data, household, travel-to-work data | 55 |

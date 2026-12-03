@@ -2,9 +2,10 @@
 
 *Local authority, wards, output areas, built-up areas, postcode boundaries, planning zones, workplace zones*
 
-21 layers.
+22 layers.
 
 <ul class="cat-index">
+  <li><a href="adm_ons_counties_unitary_authorities_dec2025/"><span class="cat-short">County and Unitary Authority Boundary 2025</span><span class="cat-sep"> — </span><span class="cat-full">Office for National Statistics (ONS) counties and unitary authorities of the United Kingdom, full resolution to the extent of the realm, December 2025</span><span class="cat-sep"> — </span><span class="cat-table">adm_ons_counties_unitary_authorities_dec2025</span></a></li>
   <li><a href="adm_nisra_dz_boundary_2021/"><span class="cat-short">Data Zone Boundary 2021 (Northern Ireland)</span><span class="cat-sep"> — </span><span class="cat-full">Northern Ireland Statistics and Research Agency (NISRA) Census 2021 Data Zones, Northern Ireland extent, February 2023</span><span class="cat-sep"> — </span><span class="cat-table">adm_nisra_dz_boundary_2021</span></a></li>
   <li><a href="adm_sg_dz_boundary_2022/"><span class="cat-short">Data Zone Boundary 2022</span><span class="cat-sep"> — </span><span class="cat-full">Scottish Government Data Zones 2022, Scotland extent, December 2024</span><span class="cat-sep"> — </span><span class="cat-table">adm_sg_dz_boundary_2022</span></a></li>
   <li><a href="adm_sg_iz_boundary_2022/"><span class="cat-short">Intermediate Zone Boundary 2022</span><span class="cat-sep"> — </span><span class="cat-full">Scottish Government Intermediate Zones 2022, Scotland extent, clipped to Mean High Water, December 2024</span><span class="cat-sep"> — </span><span class="cat-table">adm_sg_iz_boundary_2022</span></a></li>

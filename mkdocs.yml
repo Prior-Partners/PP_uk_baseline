@@ -41,11 +41,12 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 198
+  layer_count: 199
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
     - ADM/index.md
+    - "County and Unitary Authority Boundary 2025": ADM/adm_ons_counties_unitary_authorities_dec2025.md
     - "Data Zone Boundary 2021 (Northern Ireland)": ADM/adm_nisra_dz_boundary_2021.md
     - "Data Zone Boundary 2022": ADM/adm_sg_dz_boundary_2022.md
     - "Intermediate Zone Boundary 2022": ADM/adm_sg_iz_boundary_2022.md

@@ -1,6 +1,6 @@
 site_name: UK Baseline data catalogue
 site_description: A guide to every layer in the uk_baseline database.
-copyright: Developed by the Digital Innovation team, Prior + Partners — last updated 04 November 2026
+copyright: Developed by the Digital Innovation team, Prior + Partners — last updated 03 December 2026
 theme:
   name: material
   custom_dir: overrides
@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 196
+  layer_count: 198
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -228,6 +228,8 @@ nav:
     - "Traveller Caravan Count Jan 2026": HOU/hou_mhclg_lad_traveller_caravan_count_jan2026.md
   - "Health & Wellbeing (HTH)":
     - HTH/index.md
+    - "Active Lives Small Area Estimates LSOA 2023-24": HTH/hth_sportengland_lsoa_active_lives_2023_24.md
+    - "Active Lives Small Area Estimates MSOA 2023-24": HTH/hth_sportengland_msoa_active_lives_2023_24.md
     - "Childhood Obesity": HTH/hth_ohid_msoa_childhood_obesity_2024.md
     - "GP Practices": HTH/hth_nhs_gp_jan2026.md
     - "Life Expectancy 2020": HTH/hth_ohid_msoa_life_expectancy_2020.md

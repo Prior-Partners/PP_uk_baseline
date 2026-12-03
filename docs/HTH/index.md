@@ -2,9 +2,11 @@
 
 *GP surgeries, hospitals, health inequalities, disease prevalence, obesity*
 
-9 layers.
+11 layers.
 
 <ul class="cat-index">
+  <li><a href="hth_sportengland_lsoa_active_lives_2023_24/"><span class="cat-short">Active Lives Small Area Estimates LSOA 2023-24</span><span class="cat-sep"> — </span><span class="cat-full">Sport England Active Lives small area estimates: modelled proportions of adults aged 16 and over who are physically active and physically inactive, by Lower layer Super Output Area (LSOA) 2021, England, November 2023-24</span><span class="cat-sep"> — </span><span class="cat-table">hth_sportengland_lsoa_active_lives_2023_24</span></a></li>
+  <li><a href="hth_sportengland_msoa_active_lives_2023_24/"><span class="cat-short">Active Lives Small Area Estimates MSOA 2023-24</span><span class="cat-sep"> — </span><span class="cat-full">Sport England Active Lives small area estimates: modelled proportions of adults aged 16 and over who are physically active and physically inactive, by Middle layer Super Output Area (MSOA) 2021, England, November 2023-24</span><span class="cat-sep"> — </span><span class="cat-table">hth_sportengland_msoa_active_lives_2023_24</span></a></li>
   <li><a href="hth_ohid_msoa_childhood_obesity_2024/"><span class="cat-short">Childhood Obesity</span><span class="cat-sep"> — </span><span class="cat-full">Office for Health Improvement and Disparities (OHID) childhood obesity and overweight prevalence at Middle-layer Super Output Area (MSOA) 2011, period 2021/22-2023/24</span><span class="cat-sep"> — </span><span class="cat-table">hth_ohid_msoa_childhood_obesity_2024</span></a></li>
   <li><a href="hth_nhs_gp_jan2026/"><span class="cat-short">GP Practices</span><span class="cat-sep"> — </span><span class="cat-full">NHS general practice (GP) directory for England, January 2026</span><span class="cat-sep"> — </span><span class="cat-table">hth_nhs_gp_jan2026</span></a></li>
   <li><a href="hth_ohid_msoa_life_expectancy_2020/"><span class="cat-short">Life Expectancy 2020</span><span class="cat-sep"> — </span><span class="cat-full">Office for Health Improvement and Disparities (OHID) life expectancy at birth at Middle-layer Super Output Area (MSOA) 2011, period 2016-2020</span><span class="cat-sep"> — </span><span class="cat-table">hth_ohid_msoa_life_expectancy_2020</span></a></li>

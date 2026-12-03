@@ -19,7 +19,7 @@ is, how to connect QGIS, and how to use the data on a project. It is kept on the
 (office network or VPN): open the latest *P+P Staff data management handbook* PDF in
 `G:\0_Practice\10_Data management resources\01_Manuals\InDesign\`.
 
-**199 layers across 12 themes.**
+**201 layers across 12 themes.**
 
 <div class="cat-themes" markdown>
 
@@ -34,7 +34,7 @@ is, how to connect QGIS, and how to use the data on a project. It is kept on the
 | **ENV** | [Environment & Natural Assets](ENV/index.md) | Protected sites, woodland, green spaces, flood zones, air quality, noise monitoring, radiation monitoring | 33 |
 | **HER** | [Heritage & Historical Assets](HER/index.md) | Listed buildings, conservation areas, historic parks, archaeological sites | 12 |
 | **HOU** | [Housing & Living Conditions](HOU/index.md) | House prices, housing tenure, property types, energy efficiency ratings, overcrowding metrics, rental costs | 3 |
-| **HTH** | [Health & Wellbeing](HTH/index.md) | GP surgeries, hospitals, health inequalities, disease prevalence, obesity | 11 |
+| **HTH** | [Health & Wellbeing](HTH/index.md) | GP surgeries, hospitals, health inequalities, disease prevalence, obesity | 13 |
 | **MOB** | [Transport & Mobility](MOB/index.md) | Road networks, railway lines, public transport routes, cycling infrastructure, stations, paths, trails | 15 |
 | **UTL** | [Infrastructure & Utilities](UTL/index.md) | Electricity networks, gas pipelines, water infrastructure, telecoms masts, waste facilities | 8 |
 

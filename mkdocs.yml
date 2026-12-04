@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 203
+  layer_count: 206
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -231,6 +231,7 @@ nav:
     - HTH/index.md
     - "Active Lives Small Area Estimates LSOA 2023-24": HTH/hth_sportengland_lsoa_active_lives_2023_24.md
     - "Active Lives Small Area Estimates MSOA 2023-24": HTH/hth_sportengland_msoa_active_lives_2023_24.md
+    - "Child and Maternal Health District 2026": HTH/hth_ohid_lad_child_maternal_health_dec2026.md
     - "Childhood Obesity": HTH/hth_ohid_msoa_childhood_obesity_2024.md
     - "GP Practices": HTH/hth_nhs_gp_jan2026.md
     - "Life Expectancy 2020": HTH/hth_ohid_msoa_life_expectancy_2020.md
@@ -241,8 +242,10 @@ nav:
     - "Mortality Profile District 2026": HTH/hth_ohid_lad_mortality_profile_dec2026.md
     - "Mortality Rate": HTH/hth_ohid_msoa_mortality_rate.md
     - "NHS Facilities": HTH/hth_nhs_facility_2025.md
+    - "Obesity Physical Activity and Nutrition District 2026": HTH/hth_ohid_lad_obesity_activity_nutrition_dec2026.md
     - "Personal Well-being by Local Authority 2011 to 2023": HTH/hth_ons_lad_personal_wellbeing_2011_2023.md
     - "Public Health Outcomes Framework District 2026": HTH/hth_ohid_lad_public_health_outcomes_dec2026.md
+    - "Smoking Profile District 2026": HTH/hth_ohid_lad_smoking_profile_dec2026.md
     - "Unemployment": HTH/hth_ohid_msoa_unemployment.md
   - "Transport & Mobility (MOB)":
     - MOB/index.md

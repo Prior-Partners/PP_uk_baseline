@@ -1,6 +1,6 @@
 site_name: UK Baseline data catalogue
 site_description: A guide to every layer in the uk_baseline database.
-copyright: Developed by the Digital Innovation team, Prior + Partners — last updated 03 December 2026
+copyright: Developed by the Digital Innovation team, Prior + Partners — last updated 04 December 2026
 theme:
   name: material
   custom_dir: overrides
@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 201
+  layer_count: 203
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -236,7 +236,9 @@ nav:
     - "Life Expectancy 2020": HTH/hth_ohid_msoa_life_expectancy_2020.md
     - "Life Expectancy 2023": HTH/hth_ohid_msoa_life_expectancy_2023.md
     - "Local Authority Health Profiles District 2026": HTH/hth_ohid_lad_health_profiles_dec2026.md
+    - "Local Health District 2026": HTH/hth_ohid_lad_local_health_dec2026.md
     - "Long-term Disability": HTH/hth_ohid_msoa_long_term_disability_2011.md
+    - "Mortality Profile District 2026": HTH/hth_ohid_lad_mortality_profile_dec2026.md
     - "Mortality Rate": HTH/hth_ohid_msoa_mortality_rate.md
     - "NHS Facilities": HTH/hth_nhs_facility_2025.md
     - "Personal Well-being by Local Authority 2011 to 2023": HTH/hth_ons_lad_personal_wellbeing_2011_2023.md

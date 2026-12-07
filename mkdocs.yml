@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 209
+  layer_count: 210
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -232,6 +232,7 @@ nav:
     - "Active Lives Small Area Estimates LSOA 2023-24": HTH/hth_sportengland_lsoa_active_lives_2023_24.md
     - "Active Lives Small Area Estimates MSOA 2023-24": HTH/hth_sportengland_msoa_active_lives_2023_24.md
     - "Alcohol Profile District 2026": HTH/hth_ohid_lad_alcohol_profile_dec2026.md
+    - "Alcohol-specific Deaths District 2001-2024": HTH/hth_ons_lad_alcohol_specific_deaths_2001_2024.md
     - "Child and Maternal Health District 2026": HTH/hth_ohid_lad_child_maternal_health_dec2026.md
     - "Childhood Obesity": HTH/hth_ohid_msoa_childhood_obesity_2024.md
     - "GP Practices": HTH/hth_nhs_gp_jan2026.md

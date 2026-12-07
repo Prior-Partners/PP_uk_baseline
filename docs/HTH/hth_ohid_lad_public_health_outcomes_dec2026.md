@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Public Health Outcomes Framework, English local authority districts, 16 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Public Health Outcomes Framework, local authority districts (LAD), December 2026
 
 <p class="layer-short">Public Health Outcomes Framework District 2026</p>
 

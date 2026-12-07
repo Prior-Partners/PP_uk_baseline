@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Smoking Profile, English local authority districts, 9 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Smoking Profile, local authority districts (LAD), December 2026
 
 <p class="layer-short">Smoking Profile District 2026</p>
 

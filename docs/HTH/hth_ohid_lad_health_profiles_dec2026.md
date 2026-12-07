@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Local Authority Health Profiles, English local authority districts, 9 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Local Authority Health Profiles, local authority districts (LAD), December 2026
 
 <p class="layer-short">Local Authority Health Profiles District 2026</p>
 

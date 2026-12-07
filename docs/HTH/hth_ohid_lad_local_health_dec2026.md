@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Local health, public health data for small geographic areas, English local authority districts, 22 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Local Health, local authority districts (LAD), December 2026
 
 <p class="layer-short">Local Health District 2026</p>
 

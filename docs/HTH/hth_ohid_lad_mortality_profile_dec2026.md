@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Mortality Profile, English local authority districts, 5 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Mortality Profile, local authority districts (LAD), December 2026
 
 <p class="layer-short">Mortality Profile District 2026</p>
 

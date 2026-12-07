@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Child and Maternal Health, English local authority districts, 10 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Child and Maternal Health, local authority districts (LAD), December 2026
 
 <p class="layer-short">Child and Maternal Health District 2026</p>
 

@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Fingertips Obesity, physical activity and nutrition, English local authority districts, 11 indicators with every published period, December 2026
+# Office for Health Improvement and Disparities (OHID), Obesity, Physical Activity and Nutrition, local authority districts (LAD), December 2026
 
 <p class="layer-short">Obesity Physical Activity and Nutrition District 2026</p>
 

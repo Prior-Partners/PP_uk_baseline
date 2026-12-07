@@ -52,8 +52,10 @@
 **LICENCE**
 {: .sec-label }
 
-- "You may use and re use Crown copyright information from this website (other than the Royal Arms and departmental or agency logos) free of charge in any format or medium, under the terms and conditions of the Open Government Licence, provided it is reproduced accurately and not used in a misleading context." (Fingertips indicator metadata)
-- Open Government Licence v3.0.
+- Fingertips sets reuse terms for each indicator; no single licence covers this layer. No in-house or non-commercial limit is stated for these indicators.
+- 93982: "You may use and re-use Crown copyright information from this website (other than the Royal Arms and departmental or agency logos) free of charge in any format or medium, under the terms and conditions of the Open Government Licence, provided it is reproduced accurately and not used in a misleading context. Where any of the Crown copyright items on this website are being republished or copied to others, the source of the material must be identified and the copyright status acknowledged." (Fingertips indicator metadata)
+- 93105, 93106, 93107, 93108: "Please cite any use of this website as follows specifying the date of access: Office for Health Improvement and Disparities. Obesity, physical activity and nutrition profile. 2025 https://fingertips.phe.org.uk © Crown copyright" (Fingertips indicator metadata)
+- 93014, 93015, 93088, 93570, 94124, 94311: no reuse statement in the Fingertips indicator metadata.
 - Fingertips asks users to cite: Office for Health Improvement and Disparities. Public health profiles. 2026 https://fingertips.phe.org.uk/ © Crown copyright 2026.
 
 **DATA QUALITY CAVEATS**

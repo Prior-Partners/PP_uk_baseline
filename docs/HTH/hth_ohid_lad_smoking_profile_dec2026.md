@@ -50,8 +50,12 @@
 **LICENCE**
 {: .sec-label }
 
-- "You may use and re use Crown copyright information from this website (other than the Royal Arms and departmental or agency logos) free of charge in any format or medium, under the terms and conditions of the Open Government Licence, provided it is reproduced accurately and not used in a misleading context." (Fingertips indicator metadata)
-- Open Government Licence v3.0.
+- Fingertips sets reuse terms for each indicator; no single licence covers this layer. Limits stated: personal or in-house use: 93085. Check the terms before client or public use.
+- 92443: "Data may be reused referencing the Annual Population Survey" (Fingertips indicator metadata)
+- 92445: "Data may be re-used referencing the Annual Population Survey" (Fingertips indicator metadata)
+- 93085: "This material is Crown Copyright but may be reproduced without formal permission or charge for personal or in-house use and should be acknowledged as '©Crown Copyright, source: Department of Health and Social Care 2024'." (Fingertips indicator metadata)
+- 1205, 1206, 93383: "The data may be reused referencing OHID" (Fingertips indicator metadata)
+- 91743, 93454, 93753: no reuse statement in the Fingertips indicator metadata.
 - Fingertips asks users to cite: Office for Health Improvement and Disparities. Public health profiles. 2026 https://fingertips.phe.org.uk/ © Crown copyright 2026.
 
 **DATA QUALITY CAVEATS**

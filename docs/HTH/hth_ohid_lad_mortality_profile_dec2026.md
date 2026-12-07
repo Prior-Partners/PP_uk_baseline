@@ -47,8 +47,10 @@
 **LICENCE**
 {: .sec-label }
 
-- "You may use and re use Crown copyright information from this website (other than the Royal Arms and departmental or agency logos) free of charge in any format or medium, under the terms and conditions of the Open Government Licence, provided it is reproduced accurately and not used in a misleading context." (Fingertips indicator metadata)
-- Open Government Licence v3.0.
+- Fingertips sets reuse terms for each indicator; no single licence covers this layer. No in-house or non-commercial limit is stated for these indicators.
+- 41001, 92196, 92530: "Please cite any use of this website as follows specifying the date of access: Office for Health Improvement and Disparities. Public health profiles. 202x https://fingertips.phe.org.uk/ © Crown copyright 202x" (Fingertips indicator metadata)
+- 90366: "You may use and re use Crown copyright information from this website (other than the Royal Arms and departmental or agency logos) free of charge in any format or medium, under the terms and conditions of the Open Government Licence, provided it is reproduced accurately and not used in a misleading context. Where any of the Crown copyright items on this website are being republished or copied to others, the source of the material must be identified and the copyright status acknowledged. Please cite any use of this website as follows specifying the date of access: Office for Health Improvement and Disparities. Public health profiles. 202x https://fingertips.phe.org.uk/ © Crown copyright 202x" (Fingertips indicator metadata)
+- 92432: "The data may be reused referencing Office of Health Improvement and Disparities" (Fingertips indicator metadata)
 - Fingertips asks users to cite: Office for Health Improvement and Disparities. Public health profiles. 2026 https://fingertips.phe.org.uk/ © Crown copyright 2026.
 
 **DATA QUALITY CAVEATS**

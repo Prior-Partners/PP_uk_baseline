@@ -67,13 +67,23 @@
 - County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.
 - Barnsley and Sheffield are published by Fingertips under E08000016 and E08000019; lad25cd carries their 2025 codes E08000038 and E08000039 (data manager's decision, 3 December 2026); area_code keeps Fingertips' codes.
 - Suppressed, missing or unpublished values are empty, never a number such as -999.
+- Fingertips writes a rate of 0 beside the notes "Value cannot be calculated as number of cases is too small" and "Value not published for data quality reasons" when it has no value. Those cells are empty here (data manager's decision, 7 December 2026): adult smoking 2025 (City of London).
 - For some indicators Fingertips gives one value to two areas: Hackney and City of London, Cornwall and Isles of Scilly, Leicester or Leicestershire and Rutland combined; county values applied to the new North Yorkshire, Somerset and Buckinghamshire unitary authorities for earlier years.
-- Fingertips attaches a value note to 9,042 of the loaded values (for example "Interpret with caution - see Notes section in Definitions for details", "There is a data quality issue with this value"); the notes are in the download, not in this table.
+- Fingertips attaches a value note to 5,490 of the loaded values (for example "Interpret with caution - see Notes section in Definitions for details", "Value based on provisional mortality and population data"); the notes are in the download, not in this table.
 
 **ENRICHMENT**
 {: .sec-label }
 
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
+
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- Equal: hth_ohid_lad25_bowel_screening_coverage_2025, hth_ohid_lad25_breast_screening_coverage_2025, hth_ohid_lad25_cervical_screening_25_49_2024, hth_ohid_lad25_cervical_screening_50_64_2024, hth_ohid_lad25_dental_decay_5yr_olds_2024, hth_ohid_lad25_drug_misuse_mortality_2024, hth_ohid_lad25_five_a_day_fruit_veg_adults_2025, hth_ohid_lad25_life_expectancy_2025, hth_ohid_lad25_overweight_prevalence_adults_2025, hth_ohid_lad25_smoking_at_delivery_2025.
+- Similar: hth_ohid_lad25_suicide_rate_2024.
+- Part: hth_multi_lad25_alcohol_drug_harm_combined_2024, hth_ohid_lad25_maternity_early_years_combined_2024, hth_sportengland_lad25_physical_activity_combined_2025.
+- Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (adult smoking, physically active adults, physically inactive adults, smoking at time of delivery, overweight adults); Diabetes (adult smoking, physically inactive adults, overweight adults); Respiratory disease (adult smoking, smoking at time of delivery); Liver disease (overweight adults); Suicide prevention (suicide rate, persons only).
+- place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**
 {: .sec-label }

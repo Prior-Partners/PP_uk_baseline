@@ -7130,7 +7130,7 @@
 <ul>
 <li>England. 296 local authority districts in England (May 2025 boundary), one row each; geometry from uk_baseline.adm_ons_lad_boundary_may2025.</li>
 <li>10 indicators chosen for the place_plus intake (filtered list of 29 October 2026): 92904 Hospital admissions for alcohol-specific conditions in under 18s; 93085 Mothers who smoke; 93563 Dental decay at age 5; 90808 Hospital admissions due to substance misuse (15 to 24 years); 90810 Emergency hospital admissions for asthma, ages under 19; 90812 Hospital admissions for mental health conditions (under 18 years); 90813 Hospital admissions for self-harm, ages 10 to 24 years; 93479 Hospital admissions for dental caries (0 to 5 years); 91743 Premature births (less than 37 weeks gestation); 92530 Stillbirth rate.</li>
-<li>10 series (indicator, sex, age and period length). Each has one column per published period, oldest first (134 columns), and for its latest period the lower and upper limits of the 95% confidence interval, the count and the denominator where Fingertips publishes them (39 columns). Column names: <indicator><em><period></em><indicator id>; lci95 and uci95 are the lower and upper limits of the 95% confidence interval; denom is the denominator.</li>
+<li>12 series (indicator, sex, age and period length); asthma admissions are held for ages 0 to 18, 0 to 9 and 10 to 18. Each has one column per published period, oldest first (158 columns), and for its latest period the lower and upper limits of the 95% confidence interval, the count and the denominator where Fingertips publishes them (47 columns). Column names: <indicator><em><period></em><indicator id>; lci95 and uci95 are the lower and upper limits of the 95% confidence interval; denom is the denominator.</li>
 <li>Not loaded (kept in the G: download): breakdown rows (deprivation deciles and other categories), the 99.8% confidence limits, value notes, trend and comparison fields, and the profile's other indicators.</li>
 </ul>
 <p class="sec-label"><strong>CRS</strong></p>
@@ -7149,11 +7149,19 @@
 <li>Barnsley and Sheffield are published by Fingertips under E08000016 and E08000019; lad25cd carries their 2025 codes E08000038 and E08000039 (data manager's decision, 3 December 2026); area_code keeps Fingertips' codes.</li>
 <li>Suppressed, missing or unpublished values are empty, never a number such as -999.</li>
 <li>For some indicators Fingertips gives one value to two areas: Hackney and City of London, Cornwall and Isles of Scilly, Leicester or Leicestershire and Rutland combined; county values applied to the new North Yorkshire, Somerset and Buckinghamshire unitary authorities for earlier years.</li>
-<li>Fingertips attaches a value note to 5,032 of the loaded values (for example "Interpret with caution - see Notes section in Definitions for details", "There is a data quality issue with this value"); the notes are in the download, not in this table.</li>
+<li>Fingertips attaches a value note to 3,832 of the loaded values (for example "Interpret with caution - see Notes section in Definitions for details", "There is a data quality issue with this value"); the notes are in the download, not in this table.</li>
 </ul>
 <p class="sec-label"><strong>ENRICHMENT</strong></p>
 <ul>
 <li><code>sds_name</code> / <code>sds_group</code> — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.</li>
+</ul>
+<p class="sec-label"><strong>PLACE_PLUS EQUIVALENT</strong></p>
+<ul>
+<li>Equal: hth_ohid_lad25_asthma_admissions_under_19_2025, hth_ohid_lad25_dental_decay_5yr_olds_2024, hth_ohid_lad25_mh_admissions_under_18_2024, hth_ohid_lad25_self_harm_admissions_10_24_2024, hth_ohid_lad25_smoking_at_delivery_2025.</li>
+<li>Similar: hth_ohid_lad25_alcohol_specific_admissions_u18_2024, hth_ohid_lad25_dental_caries_admissions_2024, hth_ohid_lad25_substance_misuse_admissions_15_24_2024.</li>
+<li>Part: hth_multi_lad25_alcohol_drug_harm_combined_2024, hth_ohid_lad25_maternity_early_years_combined_2024.</li>
+<li>Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (premature births, smoking at time of delivery); Respiratory disease (child asthma admissions, smoking at time of delivery); Sexual and reproductive health (alcohol admissions under 18).</li>
+<li>place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.</li>
 </ul>
 <p class="sec-label"><strong>LOADED INTO uk_baseline</strong></p>
 <ul>
@@ -8084,6 +8092,166 @@
 <td><code>integer</code></td>
 <td>Census 2021 usual residents of this area: ONS Census 2021 TS001 "Number of usual residents in households and communal establishments", Census Day 21 March 2021, joined on lad25cd from uk_new.ref_census21_ts001_usual_residents. Unit: "Person". The four unitary authorities formed in April 2023 carry the sum of their former districts' figures; Barnsley and Sheffield carry their 2021 figures under their 2025 codes.</td>
 </tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2013_<wbr>14_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2013/14 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2013/14: 261.2083235.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2014_<wbr>15_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2014/15 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2014/15: 282.0160174.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2015_<wbr>16_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2015/16 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2015/16: 262.7641767.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2016_<wbr>17_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2016/17 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2016/17: 259.7366833.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2017_<wbr>18_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2017/18 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2017/18: 234.2106461.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2018_<wbr>19_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2018/19 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2018/19: 226.4344287.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2019_<wbr>20_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2019/20 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2019/20: 198.7323259.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2020_<wbr>21_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2020/21 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2020/21: 94.84485533.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2021_<wbr>22_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2021/22 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2021/22: 172.7296855.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2022_<wbr>23_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2022/23 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2022/23: 154.64654925094.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2023_<wbr>24_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2023/24 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2023/24: 185.598919339826.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2024/25 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2024/25: 177.835321063577.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>lci95_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Lower limit of the 95% confidence interval for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2024/25 (1-year period). Unit: "per 100,000" (Crude rate).</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>uci95_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Upper limit of the 95% confidence interval for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2024/25 (1-year period). Unit: "per 100,000" (Crude rate).</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>count_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Count for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2024/25 (1-year period), Fingertips field <code>Count</code>. Fingertips: "Emergency hospital admissions of children and young people aged under 19 years with primary diagnosis of either J45: Asthma or J46: Status asthmaticus"</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>0_<wbr>9_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>denom_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Denominator for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 0-9 yrs, 2024/25 (1-year period), Fingertips field <code>Denominator</code>. Fingertips: "Total population of the relevant age."</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2013_<wbr>14_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2013/14 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2013/14: 122.1734538.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2014_<wbr>15_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2014/15 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2014/15: 139.0160003.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2015_<wbr>16_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2015/16 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2015/16: 132.2390211.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2016_<wbr>17_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2016/17 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2016/17: 137.8673663.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2017_<wbr>18_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2017/18 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2017/18: 134.0618405.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2018_<wbr>19_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2018/19 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2018/19: 128.2932642.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2019_<wbr>20_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2019/20 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2019/20: 123.6252091.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2020_<wbr>21_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2020/21 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2020/21: 55.04930078.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2021_<wbr>22_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2021/22 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2021/22: 87.58979661.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2022_<wbr>23_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2022/23 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2022/23: 88.060937192793.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2023_<wbr>24_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2023/24 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2023/24: 109.14709635943.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2024/25 (1-year period): value. Unit: "per 100,000" (Crude rate). England 2024/25: 99.227554300348.</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>lci95_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Lower limit of the 95% confidence interval for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2024/25 (1-year period). Unit: "per 100,000" (Crude rate).</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>uci95_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Upper limit of the 95% confidence interval for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2024/25 (1-year period). Unit: "per 100,000" (Crude rate).</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>count_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Count for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2024/25 (1-year period), Fingertips field <code>Count</code>. Fingertips: "Emergency hospital admissions of children and young people aged under 19 years with primary diagnosis of either J45: Asthma or J46: Status asthmaticus"</td>
+</tr>
+<tr>
+<td><code>asthma_<wbr>admissions_<wbr>u19_<wbr>10_<wbr>18_<wbr>yrs_<wbr>2024_<wbr>25_<wbr>denom_<wbr>90810</code></td>
+<td><code>double precision</code></td>
+<td>Denominator for Fingertips indicator 90810 "Hospital admissions for asthma (under 19 years)", Persons, 10-18 yrs, 2024/25 (1-year period), Fingertips field <code>Denominator</code>. Fingertips: "Total population of the relevant age."</td>
+</tr>
 </tbody>
 </table>
 
@@ -8115,7 +8283,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Developed by the Digital Innovation team, Prior + Partners — last updated 04 December 2026
+      Developed by the Digital Innovation team, Prior + Partners — last updated 07 December 2026
     </div>
   
   

@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 212
+  layer_count: 214
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -235,6 +235,7 @@ nav:
     - "Alcohol-specific Deaths District 2001-2024": HTH/hth_ons_lad_alcohol_specific_deaths_2001_2024.md
     - "Child and Maternal Health District 2026": HTH/hth_ohid_lad_child_maternal_health_dec2026.md
     - "Childhood Obesity": HTH/hth_ohid_msoa_childhood_obesity_2024.md
+    - "Children and Young People Mental Health County 2026": HTH/hth_ohid_ctyua_children_mental_health_dec2026.md
     - "GP Practices": HTH/hth_nhs_gp_jan2026.md
     - "Life Expectancy 2020": HTH/hth_ohid_msoa_life_expectancy_2020.md
     - "Life Expectancy 2023": HTH/hth_ohid_msoa_life_expectancy_2023.md
@@ -249,6 +250,7 @@ nav:
     - "Obesity Physical Activity and Nutrition District 2026": HTH/hth_ohid_lad_obesity_activity_nutrition_dec2026.md
     - "Obesity Physical Activity and Nutrition MSOA 2026": HTH/hth_ohid_msoa_obesity_activity_nutrition_dec2026.md
     - "Personal Well-being by Local Authority 2011 to 2023": HTH/hth_ons_lad_personal_wellbeing_2011_2023.md
+    - "Public Health Outcomes Framework County 2026": HTH/hth_ohid_ctyua_public_health_outcomes_dec2026.md
     - "Public Health Outcomes Framework District 2026": HTH/hth_ohid_lad_public_health_outcomes_dec2026.md
     - "Smoking Profile District 2026": HTH/hth_ohid_lad_smoking_profile_dec2026.md
     - "Unemployment": HTH/hth_ohid_msoa_unemployment.md

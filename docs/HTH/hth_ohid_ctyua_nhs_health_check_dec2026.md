@@ -74,7 +74,7 @@
 {: .sec-label }
 
 - Equal: hth_ohid_ctyua25_health_checks_combined_2026.
-- Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Adult mental health and wellbeing (adult smoking, overweight adults); Cardiovascular disease (health checks received, adult smoking, physically inactive adults, overweight adults); Dementia (physically inactive adults, health checks received); Diabetes (health checks received, adult smoking, physically inactive adults, overweight adults).
+- Also holds indicators of Fingertips profiles that are not loaded as county layers of their own: Adult mental health and wellbeing (adult smoking, overweight adults); Cardiovascular disease (health checks received, adult smoking, physically inactive adults, overweight adults); Dementia (physically inactive adults, health checks received); Diabetes (health checks received, adult smoking, physically inactive adults, overweight adults).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

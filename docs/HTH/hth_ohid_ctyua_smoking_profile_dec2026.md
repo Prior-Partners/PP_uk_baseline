@@ -82,7 +82,7 @@
 {: .sec-label }
 
 - Equal: hth_ohid_ctyua25_smoking_tobacco_outcomes_2024.
-- Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Adult mental health and wellbeing (adult smoking, smoking, mental health condition); Child and maternal health (child asthma admissions, smoking at time of delivery, premature births, stillbirths); Mortality (stillbirths, deaths due to smoking); Cardiovascular disease (adult smoking); Diabetes (adult smoking).
+- Also holds indicators of Fingertips profiles that are not loaded as county layers of their own: Adult mental health and wellbeing (adult smoking, smoking, mental health condition); Child and maternal health (child asthma admissions, smoking at time of delivery, premature births, stillbirths); Mortality (stillbirths, deaths due to smoking); Cardiovascular disease (adult smoking); Diabetes (adult smoking).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

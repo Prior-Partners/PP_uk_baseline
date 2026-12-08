@@ -78,7 +78,7 @@
 {: .sec-label }
 
 - Equal: hth_nhs_ctyua25_smi_qof_prevalence_2025, hth_ohid_ctyua25_breastfeeding_6_8_weeks_2025, hth_ohid_ctyua25_lac_emotional_wellbeing_2025, hth_ohid_ctyua25_sen_semh_pupils_2025.
-- Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Adult mental health and wellbeing (mental health register prevalence); Child and maternal health (substance misuse admissions, self-harm admissions, breastfeeding, alcohol admissions under 18, smoking at time of delivery, premature births, stillbirths, physically active children, pupils' mental health needs, looked after children's wellbeing); Mortality (stillbirths); Suicide prevention (mental health register prevalence).
+- Also holds indicators of Fingertips profiles that are not loaded as county layers of their own: Adult mental health and wellbeing (mental health register prevalence); Child and maternal health (substance misuse admissions, self-harm admissions, breastfeeding, alcohol admissions under 18, smoking at time of delivery, premature births, stillbirths, physically active children, pupils' mental health needs, looked after children's wellbeing); Mortality (stillbirths); Suicide prevention (mental health register prevalence).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

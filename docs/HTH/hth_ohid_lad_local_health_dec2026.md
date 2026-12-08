@@ -80,9 +80,9 @@
 - County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.
 - Barnsley and Sheffield are published by Fingertips under E08000016 and E08000019; lad25cd carries their 2025 codes E08000038 and E08000039 (data manager's decision, 3 December 2026); area_code keeps Fingertips' codes.
 - Suppressed, missing or unpublished values are empty, never a number such as -999.
-- Long-term benefit claimants 2024/25, Isles of Scilly: Fingertips publishes 0, which means under 5 people each month, not necessarily none. The value and the count are empty here (data manager's decision, 7 December 2026).
+- Long-term benefit claimants 2024/25 (93098): Fingertips adds up monthly figures from which counts under 5 were removed. The Isles of Scilly show 0 with a count of 0, kept as published (data manager's decision, 8 December 2026); a 0 can mean under 5 people each month, not necessarily nobody. The other figures run low too, because their small months were removed as well.
 - For some indicators Fingertips gives one value to two areas: Hackney and City of London, Cornwall and Isles of Scilly, Leicester or Leicestershire and Rutland combined; county values applied to the new North Yorkshire, Somerset and Buckinghamshire unitary authorities for earlier years.
-- Fingertips attaches a value note to 623 of the loaded values (for example "Value derived from monthly figures where counts < 5 were suppressed, and all other counts rounded to the nearest 5", "Value for Cornwall and Isles of Scilly combined"); the notes are in the download, not in this table.
+- Fingertips attaches a value note to 624 of the loaded values (for example "Value derived from monthly figures where counts < 5 were suppressed, and all other counts rounded to the nearest 5", "Value for Cornwall and Isles of Scilly combined"); the notes are in the download, not in this table.
 
 **ENRICHMENT**
 {: .sec-label }

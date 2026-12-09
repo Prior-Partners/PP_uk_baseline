@@ -81,7 +81,7 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_ctyua25_smoking_tobacco_outcomes_2024.
+- hth_ohid_ctyua25_smoking_tobacco_outcomes_2024 (equal): smoking_attributable_admissions_<years>_93753, smoking_attributable_mortality_<years>_93748
 - Also holds indicators of Fingertips profiles that are not loaded as county layers of their own: Adult mental health and wellbeing (adult smoking, smoking, mental health condition); Child and maternal health (child asthma admissions, smoking at time of delivery, premature births, stillbirths); Mortality (stillbirths, deaths due to smoking); Cardiovascular disease (adult smoking); Diabetes (adult smoking).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

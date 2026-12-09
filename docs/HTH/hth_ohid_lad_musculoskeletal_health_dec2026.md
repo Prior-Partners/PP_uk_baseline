@@ -69,8 +69,9 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_depression_anxiety_prevalence_2017, hth_ohid_lad25_overweight_prevalence_adults_2025.
-- Part: hth_sportengland_lad25_physical_activity_combined_2025.
+- hth_ohid_lad25_depression_anxiety_prevalence_2017 (equal): depression_anxiety_<years>_93376
+- hth_ohid_lad25_overweight_prevalence_adults_2025 (equal): overweight_obese_adults_<years>_93088
+- hth_sportengland_lad25_physical_activity_combined_2025 (part): physically_active_adults_<years>_93014, physically_inactive_adults_<years>_93015
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (adult smoking, physically active adults, physically inactive adults, overweight adults); Diabetes (adult smoking, physically inactive adults, overweight adults); Respiratory disease (adult smoking); Liver disease (overweight adults).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

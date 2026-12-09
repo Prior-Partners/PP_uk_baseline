@@ -73,6 +73,11 @@
     - 3 — Requires Improvement
     - 4 — Inadequate
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- edu_dfe_school_points_combined_2026 (part): 118 of its 137 value columns; names differ, for example place_plus's phase is our phase_of_education_name
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

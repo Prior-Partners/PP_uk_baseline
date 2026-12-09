@@ -66,6 +66,11 @@
 - Northern Ireland not included (publisher decision).
 - Time-series — only the current cross-section is published; historical AHAH versions are separate datasets.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- dem_cdrc_lsoa21_access_healthy_assets_hazards_2026 (part): 60 of its 80 value columns; names differ, for example place_plus's ahah_percentile is our ahah_pct
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

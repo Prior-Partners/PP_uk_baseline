@@ -63,7 +63,9 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Similar: hth_ohid_lad25_alcohol_related_admissions_2024, hth_ohid_lad25_alcohol_specific_admissions_2024, hth_ohid_lad25_alcohol_specific_admissions_u18_2024.
+- hth_ohid_lad25_alcohol_related_admissions_2024 (similar): alcohol_related_admissions_persons_2023_24_93765
+- hth_ohid_lad25_alcohol_specific_admissions_2024 (similar): alcohol_specific_admissions_persons_<years>_92906
+- hth_ohid_lad25_alcohol_specific_admissions_u18_2024 (similar): alcohol_admissions_u18_persons_<years>_92904
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Liver disease (alcohol-specific admissions); Sexual and reproductive health (alcohol admissions under 18).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

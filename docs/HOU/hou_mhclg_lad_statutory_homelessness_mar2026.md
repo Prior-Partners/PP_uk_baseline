@@ -61,6 +61,11 @@
 
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- housing_mhclg_lad25_statutory_homelessness_children_2024 (part): ta_children, ta_households_with_children, households_in_area_thousands, relief_duty_owed, relief_duty_with_children, ta_duty_in_another_la, ta_other_la_with_children; ours are January to March 2026, place_plus's July to September 2025. Length of time in temporary accommodation by type of accommodation only (ta_children_<type>_<band>), not place_plus's all-types bands; place_plus's per-1,000 rates are not held.
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

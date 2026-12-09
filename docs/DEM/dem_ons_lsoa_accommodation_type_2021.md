@@ -61,6 +61,11 @@ Census 2021 categorises accommodation type as:
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 - `msoa21hclnm` — House of Commons Library readable MSOA name, joined at load on msoa21cd from House of Commons Library MSOA Names v2.3 (13 February 2026). Open Parliament Licence.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- dem_ons_lsoa21_census_accommodation_type_2021 (equal): detached_perc, semi_detached_perc, terraced_perc, in_a_purpose_built_block_of_flats_or_tenement_perc, part_of_a_converted_or_shared_house_including_bedsits_perc, part_of_another_converted_building_perc, in_commercial building_perc, caravan_or_other_mobile_or_temporary_structure_perc
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

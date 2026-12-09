@@ -73,6 +73,12 @@
 
 - uk_baseline.edu_dfe_school_may2026. Subset created 13 May 2026.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- edu_dfe_school_points_combined_2026 (part): 120 of its 137 value columns; names differ, for example place_plus's phase is our phase_of_education_name
+- edu_dfe_school_points_primary_2026 (part): 121 of its 134 value columns; same names
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

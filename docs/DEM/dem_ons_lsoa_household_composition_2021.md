@@ -58,6 +58,11 @@ A household containing at least one married couple is classified as a married co
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 - `msoa21hclnm` — House of Commons Library readable MSOA name, joined at load on msoa21cd from House of Commons Library MSOA Names v2.3 (13 February 2026). Open Parliament Licence.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- dem_ons_lsoa21_census_household_composition_2021 (equal): all 23 value columns, and 23 counts or totals; names differ, for example place_plus's households_with_dependant_children_percent is our households_with_dependant_children_perc
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

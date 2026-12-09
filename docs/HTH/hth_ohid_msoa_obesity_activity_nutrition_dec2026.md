@@ -67,7 +67,7 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_msoa21_childhood_obesity_2024.
+- hth_ohid_msoa21_childhood_obesity_2024 (equal): reception_obesity_2021_22_23_24_93105, reception_overweight_2021_22_23_24_93106, year6_obesity_2021_22_23_24_93107, year6_overweight_2021_22_23_24_93108
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

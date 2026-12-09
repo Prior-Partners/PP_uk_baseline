@@ -65,7 +65,8 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_fast_food_outlets_2024, hth_ohid_lad25_ltc_employment_gap_2023.
+- hth_ohid_lad25_fast_food_outlets_2024 (equal): fast_food_outlets_2024_94124
+- hth_ohid_lad25_ltc_employment_gap_2023 (equal): long_term_condition_employment_gap_<years>_90282
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

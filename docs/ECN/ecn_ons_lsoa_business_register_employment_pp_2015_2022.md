@@ -61,6 +61,11 @@
 - sds_name / sds_group - Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over MHCLG English devolution policy, joined at enrichment via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 - msoa21hclnm - House of Commons Library readable MSOA name, best-fit assigned from the 2011 LSOA. Open Parliament Licence.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- ecn_ons_lsoa11_business_register_employment_change_2022 (equal): all 19 value columns, and 3 counts or totals; same names
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

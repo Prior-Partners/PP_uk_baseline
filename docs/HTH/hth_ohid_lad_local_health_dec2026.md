@@ -92,7 +92,8 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: ecn_ohid_lad25_out_of_work_benefit_2025, hth_ohid_lad25_emergency_admissions_combined_2021.
+- ecn_ohid_lad25_out_of_work_benefit_2025 (equal): out_of_work_benefit_claimants_2024_25_93097
+- hth_ohid_lad25_emergency_admissions_combined_2021 (equal): emergency_admissions_all_causes_2016_17_20_21_93227, stroke_emergency_admissions_2016_17_20_21_93231, self_harm_emergency_admissions_2016_17_20_21_93239
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

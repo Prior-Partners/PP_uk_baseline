@@ -64,6 +64,11 @@
 - Scotland and Northern Ireland geography, added 3 September 2026 through the uk_new staging schema (route attr_join, data manager decision to keep the nations' own units in their own columns): `iz22cd`/`iz22nm` hold the Intermediate Zone 2022 for the 46,363 Scottish rows, code from the NRS Census 2022 Output Area to Data Zone and Intermediate Zone lookup (uk.ref_oa22_dz22_iz22_lu_dec2024) and name from uk_baseline.adm_sg_iz_boundary_2022; `sdz21cd`/`sdz21nm` hold the Super Data Zone 2021 for the 3,780 Northern Ireland rows, from uk_baseline.adm_nisra_dz_boundary_2021. `lad22cd`/`lad22nm` and `lad25cd`/`lad25nm` were filled for Scotland from the NRS `council` code and for Northern Ireland from the NISRA `lgd2014_cd` code, names from uk_baseline.adm_ons_lad_boundary_may2022 and _may2025 (the Office for National Statistics local authority district geography is UK-wide, so these are the same geography, not an equivalent). Row count unchanged at 239,023; no numeric value changed.
 - Intermediate Zones (2,500 to 6,000 household residents) and Super Data Zones (about 2,240 people) are each nation's next level above the small area; they are not the same size as an MSOA (5,000 to 15,000 people) and must not be compared with MSOA figures as like for like. `msoa21cd`, `msoa21nm`, `msoa21hclnm`, `ctyua25cd`, `ctyua25nm`, `sds_name` and `sds_group` remain NULL outside England and Wales because those geographies and classifications do not exist there (Wales has a county but no SDS).
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- hth_ons_lsoa21_census_unpaid_care_2021 (part): no_unpaid_care, unpaid_care_50_hours_or_more; ours are Output Area counts, place_plus's are LSOA figures
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

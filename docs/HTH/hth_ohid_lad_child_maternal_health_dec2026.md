@@ -78,9 +78,16 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_asthma_admissions_under_19_2025, hth_ohid_lad25_dental_decay_5yr_olds_2024, hth_ohid_lad25_mh_admissions_under_18_2024, hth_ohid_lad25_self_harm_admissions_10_24_2024, hth_ohid_lad25_smoking_at_delivery_2025.
-- Similar: hth_ohid_lad25_alcohol_specific_admissions_u18_2024, hth_ohid_lad25_dental_caries_admissions_2024, hth_ohid_lad25_substance_misuse_admissions_15_24_2024.
-- Part: hth_multi_lad25_alcohol_drug_harm_combined_2024, hth_ohid_lad25_maternity_early_years_combined_2024.
+- hth_multi_lad25_alcohol_drug_harm_combined_2024 (part): substance_misuse_admissions_15_24_<years>_90808
+- hth_ohid_lad25_alcohol_specific_admissions_u18_2024 (similar): alcohol_admissions_u18_<years>_92904
+- hth_ohid_lad25_asthma_admissions_under_19_2025 (equal): asthma_admissions_u19_<years>_90810, asthma_admissions_u19_0_9_yrs_<years>_90810, asthma_admissions_u19_10_18_yrs_<years>_90810
+- hth_ohid_lad25_dental_caries_admissions_2024 (similar): dental_caries_admissions_0_5_<years>_93479
+- hth_ohid_lad25_dental_decay_5yr_olds_2024 (equal): dental_decay_age5_<years>_93563
+- hth_ohid_lad25_maternity_early_years_combined_2024 (part): premature_births_<years>_91743, stillbirth_rate_<years>_92530
+- hth_ohid_lad25_mh_admissions_under_18_2024 (equal): mental_health_admissions_u18_<years>_90812
+- hth_ohid_lad25_self_harm_admissions_10_24_2024 (equal): self_harm_admissions_10_24_<years>_90813
+- hth_ohid_lad25_smoking_at_delivery_2025 (equal): smoking_at_delivery_<years>_93085
+- hth_ohid_lad25_substance_misuse_admissions_15_24_2024 (similar): substance_misuse_admissions_15_24_<years>_90808
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (premature births, smoking at time of delivery); Respiratory disease (child asthma admissions, smoking at time of delivery); Sexual and reproductive health (alcohol admissions under 18).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

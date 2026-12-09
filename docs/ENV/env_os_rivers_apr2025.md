@@ -53,6 +53,11 @@
 - The source feature's original primary key is preserved as `source_fid`; `gid` is a fresh surrogate primary key.
 - Features with no MSOA overlap (offshore or outside England & Wales) are kept whole, with NULL geography columns.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- env_os_open_rivers_2026 (part): form, length_m
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

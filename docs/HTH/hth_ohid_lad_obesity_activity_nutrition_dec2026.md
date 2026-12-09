@@ -75,7 +75,10 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_fast_food_outlets_2024, hth_ohid_lad25_five_a_day_fruit_veg_adults_2025, hth_ohid_lad25_overweight_prevalence_adults_2025, hth_sportengland_lad25_physical_activity_combined_2025.
+- hth_ohid_lad25_fast_food_outlets_2024 (equal): fast_food_outlets_2024_94124
+- hth_ohid_lad25_five_a_day_fruit_veg_adults_2025 (equal): five_a_day_adults_2024_25_93982
+- hth_ohid_lad25_overweight_prevalence_adults_2025 (equal): overweight_obese_adults_<years>_93088
+- hth_sportengland_lad25_physical_activity_combined_2025 (equal): physically_active_adults_<years>_93014, physically_inactive_adults_<years>_93015, physically_active_children_<years>_93570, less_active_children_<years>_94311
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (physically active adults, physically inactive adults, overweight adults); Diabetes (physically inactive adults, overweight adults); Liver disease (overweight adults).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

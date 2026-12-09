@@ -80,9 +80,15 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_life_expectancy_2025, hth_ohid_lad25_overweight_prevalence_adults_2025, hth_ohid_lad25_smoking_at_delivery_2025, hth_ohid_lad25_smoking_prevalence_adults_2024.
-- Similar: hth_ohid_lad25_alcohol_specific_admissions_u18_2024, hth_ohid_lad25_suicide_rate_2024.
-- Part: hth_ohid_lad25_maternity_early_years_combined_2024, hth_ohid_lad25_smoking_prevalence_routine_manual_2023, hth_sportengland_lad25_physical_activity_combined_2025.
+- hth_ohid_lad25_alcohol_specific_admissions_u18_2024 (similar): alcohol_admissions_u18_<years>_92904
+- hth_ohid_lad25_life_expectancy_2025 (equal): life_expectancy_birth_female_<years>_90366, life_expectancy_birth_male_<years>_90366
+- hth_ohid_lad25_maternity_early_years_combined_2024 (part): infant_mortality_<years>_92196
+- hth_ohid_lad25_overweight_prevalence_adults_2025 (equal): overweight_obese_adults_<years>_93088
+- hth_ohid_lad25_smoking_at_delivery_2025 (equal): smoking_at_delivery_<years>_93085
+- hth_ohid_lad25_smoking_prevalence_adults_2024 (equal): smoking_prevalence_adults_2022_24_92443
+- hth_ohid_lad25_smoking_prevalence_routine_manual_2023 (part): smoking_routine_manual_<years>_92445
+- hth_ohid_lad25_suicide_rate_2024 (similar): suicide_rate_<years>_41001
+- hth_sportengland_lad25_physical_activity_combined_2025 (part): physically_active_adults_<years>_93014
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (adult smoking, physically active adults, smoking at time of delivery, overweight adults); Diabetes (adult smoking, overweight adults); Respiratory disease (adult smoking, smoking at time of delivery); Liver disease (overweight adults); Sexual and reproductive health (alcohol admissions under 18); Suicide prevention (suicide rate, persons only).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

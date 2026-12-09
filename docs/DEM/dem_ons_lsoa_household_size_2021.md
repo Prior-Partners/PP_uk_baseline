@@ -51,6 +51,11 @@
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 - `msoa21hclnm` — House of Commons Library readable MSOA name, joined at load on msoa21cd from House of Commons Library MSOA Names v2.3 (13 February 2026). Open Parliament Licence.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- dem_ons_lsoa21_census_household_size_2021 (equal): all 9 value columns, and 9 counts or totals; names differ, for example place_plus's eight_or_more_people_in_household_percent is our 8_or_more_people_in_household_perc
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

@@ -60,6 +60,11 @@
 
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- housing_mhclg_lad25_traveller_caravan_count_2025 (part): 11 of its 28 value columns, and 2 counts or totals; names differ, for example place_plus's caravans_private_authorised_permanent is our private_permanent_jan25
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

@@ -58,6 +58,11 @@
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 - `msoa21hclnm` — House of Commons Library readable MSOA name, assigned at load from the feature's representative point in its 2021 MSOA (uk_baseline.adm_ons_msoa_boundary_2021). Open Parliament Licence.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- env_ea_pollution_incident_points_2025 (part): not_date, eil_air, eil_land, eil_water, pollutants; 5 place_plus columns are worked out from ours (for example cat_air from eil_air)
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 

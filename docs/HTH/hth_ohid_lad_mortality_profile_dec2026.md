@@ -70,9 +70,11 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_drug_misuse_mortality_2024, hth_ohid_lad25_life_expectancy_2025.
-- Similar: hth_ohid_lad25_suicide_rate_2024.
-- Part: hth_multi_lad25_alcohol_drug_harm_combined_2024, hth_ohid_lad25_maternity_early_years_combined_2024.
+- hth_multi_lad25_alcohol_drug_harm_combined_2024 (part): drug_misuse_deaths_persons_<years>_92432
+- hth_ohid_lad25_drug_misuse_mortality_2024 (equal): drug_misuse_deaths_persons_<years>_92432
+- hth_ohid_lad25_life_expectancy_2025 (equal): life_expectancy_birth_female_<years>_90366, life_expectancy_birth_male_<years>_90366
+- hth_ohid_lad25_maternity_early_years_combined_2024 (part): infant_mortality_<years>_92196, stillbirth_rate_<years>_92530
+- hth_ohid_lad25_suicide_rate_2024 (similar): suicide_rate_persons_<years>_41001
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Suicide prevention (suicide rate).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

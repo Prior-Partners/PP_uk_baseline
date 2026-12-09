@@ -77,8 +77,15 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_lung_cancer_registrations_2019, hth_ohid_lad25_oesophageal_cancer_registrations_2019, hth_ohid_lad25_oral_cancer_registrations_2019, hth_ohid_lad25_smoking_at_delivery_2025, hth_ohid_lad25_smoking_attributable_admissions_2023, hth_ohid_lad25_smoking_prevalence_adults_2024, hth_ohid_lad25_smoking_prevalence_longterm_mh_2023, hth_ohid_lad25_smoking_prevalence_routine_manual_2023.
-- Part: hth_ohid_lad25_maternity_early_years_combined_2024.
+- hth_ohid_lad25_lung_cancer_registrations_2019 (equal): lung_cancer_registrations_<years>
+- hth_ohid_lad25_maternity_early_years_combined_2024 (part): premature_births_<years>_91743
+- hth_ohid_lad25_oesophageal_cancer_registrations_2019 (equal): oesophageal_cancer_registrations_<years>_93383
+- hth_ohid_lad25_oral_cancer_registrations_2019 (equal): oral_cancer_registrations_<years>
+- hth_ohid_lad25_smoking_at_delivery_2025 (equal): smoking_at_delivery_<years>_93085
+- hth_ohid_lad25_smoking_attributable_admissions_2023 (equal): smoking_attributable_admissions_<years>_93753
+- hth_ohid_lad25_smoking_prevalence_adults_2024 (equal): smoking_prevalence_adults_2022_24_92443
+- hth_ohid_lad25_smoking_prevalence_longterm_mh_2023 (equal): smoking_mental_health_condition_<years>_93454
+- hth_ohid_lad25_smoking_prevalence_routine_manual_2023 (part): smoking_routine_manual_<years>_92445
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (premature births, adult smoking, smoking at time of delivery); Diabetes (adult smoking); Respiratory disease (adult smoking, smoking at time of delivery).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

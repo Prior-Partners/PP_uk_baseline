@@ -74,7 +74,7 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_ctyua25_health_checks_combined_2026.
+- hth_ohid_ctyua25_health_checks_combined_2026 (equal): health_check_invited_<years>_91733, health_check_received_<years>_91734, health_check_taken_up_<years>_91735
 - Also holds indicators of Fingertips profiles that are not loaded as county layers of their own: Adult mental health and wellbeing (adult smoking, overweight adults); Cardiovascular disease (health checks received, adult smoking, physically inactive adults, overweight adults); Dementia (physically inactive adults, health checks received); Diabetes (health checks received, adult smoking, physically inactive adults, overweight adults).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

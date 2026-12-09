@@ -85,9 +85,20 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_lad25_bowel_screening_coverage_2025, hth_ohid_lad25_breast_screening_coverage_2025, hth_ohid_lad25_cervical_screening_25_49_2024, hth_ohid_lad25_cervical_screening_50_64_2024, hth_ohid_lad25_dental_decay_5yr_olds_2024, hth_ohid_lad25_drug_misuse_mortality_2024, hth_ohid_lad25_five_a_day_fruit_veg_adults_2025, hth_ohid_lad25_life_expectancy_2025, hth_ohid_lad25_overweight_prevalence_adults_2025, hth_ohid_lad25_smoking_at_delivery_2025.
-- Similar: hth_ohid_lad25_suicide_rate_2024.
-- Part: hth_multi_lad25_alcohol_drug_harm_combined_2024, hth_ohid_lad25_maternity_early_years_combined_2024, hth_sportengland_lad25_physical_activity_combined_2025.
+- hth_multi_lad25_alcohol_drug_harm_combined_2024 (part): drug_misuse_deaths_<years>_92432
+- hth_ohid_lad25_bowel_screening_coverage_2025 (equal): bowel_screening_<years>_91720
+- hth_ohid_lad25_breast_screening_coverage_2025 (equal): breast_screening_<years>_22001
+- hth_ohid_lad25_cervical_screening_25_49_2024 (equal): cervical_screening_25_49_<years>_93560
+- hth_ohid_lad25_cervical_screening_50_64_2024 (equal): cervical_screening_50_64_<years>_93561
+- hth_ohid_lad25_dental_decay_5yr_olds_2024 (equal): dental_decay_age5_<years>_93563
+- hth_ohid_lad25_drug_misuse_mortality_2024 (equal): drug_misuse_deaths_<years>_92432
+- hth_ohid_lad25_five_a_day_fruit_veg_adults_2025 (equal): five_a_day_adults_2024_25_93982
+- hth_ohid_lad25_life_expectancy_2025 (equal): life_expectancy_birth_female_<years>_90366, life_expectancy_birth_male_<years>_90366
+- hth_ohid_lad25_maternity_early_years_combined_2024 (part): infant_mortality_<years>_92196
+- hth_ohid_lad25_overweight_prevalence_adults_2025 (equal): overweight_obese_adults_<years>_93088
+- hth_ohid_lad25_smoking_at_delivery_2025 (equal): smoking_at_delivery_<years>_93085
+- hth_ohid_lad25_suicide_rate_2024 (similar): suicide_rate_<years>_41001
+- hth_sportengland_lad25_physical_activity_combined_2025 (part): physically_active_adults_<years>_93014, physically_inactive_adults_<years>_93015, physically_active_children_<years>_93570
 - Also holds indicators of Fingertips profiles that are not loaded as layers of their own: Vision (adult smoking, physically active adults, physically inactive adults, smoking at time of delivery, overweight adults); Diabetes (adult smoking, physically inactive adults, overweight adults); Respiratory disease (adult smoking, smoking at time of delivery); Liver disease (overweight adults); Suicide prevention (suicide rate, persons only).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

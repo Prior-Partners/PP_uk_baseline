@@ -57,7 +57,7 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Part: hth_multi_lad25_alcohol_drug_harm_combined_2024.
+- hth_multi_lad25_alcohol_drug_harm_combined_2024 (part): alcohol_specific_deaths_<years>
 - place_plus also keeps counts and England values for every period; this layer keeps the count for the latest period only.
 
 **LOADED INTO uk_baseline**

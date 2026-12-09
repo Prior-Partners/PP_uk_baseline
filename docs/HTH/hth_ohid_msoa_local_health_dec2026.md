@@ -93,8 +93,12 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_msoa21_childhood_obesity_2024, hth_ohid_msoa21_emergency_admissions_combined_2021, hth_ohid_msoa21_mortality_combined_2023, hth_ohid_msoa21_respiratory_mortality_all_ages_2023.
-- Similar: hth_ohid_msoa21_general_fertility_rate_2022, hth_ohid_msoa21_low_birth_weight_2022.
+- hth_ohid_msoa21_childhood_obesity_2024 (equal): reception_obesity_2021_22_23_24_93105, reception_overweight_2021_22_23_24_93106, year6_obesity_2021_22_23_24_93107, year6_overweight_2021_22_23_24_93108
+- hth_ohid_msoa21_emergency_admissions_combined_2021 (equal): emergency_admissions_all_causes_2016_17_20_21_93227, stroke_emergency_admissions_2016_17_20_21_93231, self_harm_emergency_admissions_2016_17_20_21_93239
+- hth_ohid_msoa21_general_fertility_rate_2022 (similar): general_fertility_rate_2020_24_93089
+- hth_ohid_msoa21_low_birth_weight_2022 (similar): low_birth_weight_2020_24_93092
+- hth_ohid_msoa21_mortality_combined_2023 (equal): mortality_all_causes_u75_2019_23_93252, mortality_cancer_u75_2019_23_93254, mortality_cardiovascular_u75_2019_23_93256, mortality_preventable_u75_2019_23_93480
+- hth_ohid_msoa21_respiratory_mortality_all_ages_2023 (equal): mortality_respiratory_2019_23_93260
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 
 **LOADED INTO uk_baseline**

@@ -93,8 +93,11 @@
 **PLACE_PLUS EQUIVALENT**
 {: .sec-label }
 
-- Equal: hth_ohid_ctyua25_breastfeeding_6_8_weeks_2025, hth_ohid_ctyua25_healthy_life_expectancy_birth_2024, hth_ohid_ctyua25_lac_emotional_wellbeing_2025, hth_ohid_ctyua25_smi_stable_accommodation_2021.
-- Similar: hth_ohid_ctyua25_smi_premature_mortality_2023.
+- hth_ohid_ctyua25_breastfeeding_6_8_weeks_2025 (equal): breastfeeding_6_8_weeks_<years>_92517
+- hth_ohid_ctyua25_healthy_life_expectancy_birth_2024 (equal): healthy_life_expectancy_birth_female_2022_24_90362, healthy_life_expectancy_birth_male_2022_24_90362
+- hth_ohid_ctyua25_lac_emotional_wellbeing_2025 (equal): looked_after_children_wellbeing_concern_<years>_92315
+- hth_ohid_ctyua25_smi_premature_mortality_2023 (similar): excess_mortality_mental_health_<years>_93582
+- hth_ohid_ctyua25_smi_stable_accommodation_2021 (equal): mental_health_stable_accommodation_<years>_10602
 - Also holds indicators of Fingertips profiles that are not loaded as county layers of their own: Adult mental health and wellbeing (excess mortality, mental illness, adult smoking, physically active adults, overweight adults, healthy life expectancy, stable accommodation, suicide rate); Child and maternal health (infant mortality, breastfeeding, smoking at time of delivery, dental decay age 5, physically active children, looked after children's wellbeing); Mortality (life expectancy, infant mortality, suicide rate, persons only, drug misuse deaths, persons only, excess mortality, mental illness); Cardiovascular disease (adult smoking, physically inactive adults, overweight adults); Dementia (physically inactive adults); Diabetes (adult smoking, physically inactive adults, overweight adults); Suicide prevention (suicide rate, persons only).
 - place_plus also keeps counts, denominators and England values for every period; this layer keeps counts and denominators for the latest period only.
 

@@ -72,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#sport-england-active-lives-small-area-estimates-modelled-proportions-of-adults-aged-16-and-over-who-are-physically-active-and-physically-inactive-by-lower-layer-super-output-area-lsoa-2021-england-november-2023-24" class="md-skip">
+        <a href="#sport-england-active-lives-modelled-proportions-of-adults-aged-16-and-over-and-children-aged-5-to-16-who-are-physically-active-and-inactive-lower-layer-super-output-areas-lsoa-england-november-2023-24-children-2021-22" class="md-skip">
           Skip to content
         </a>
       
@@ -7375,7 +7375,7 @@
 
 
 
-<h1 id="sport-england-active-lives-small-area-estimates-modelled-proportions-of-adults-aged-16-and-over-who-are-physically-active-and-physically-inactive-by-lower-layer-super-output-area-lsoa-2021-england-november-2023-24">Sport England Active Lives small area estimates: modelled proportions of adults aged 16 and over who are physically active and physically inactive, by Lower layer Super Output Area (LSOA) 2021, England, November 2023-24<a class="headerlink" href="#sport-england-active-lives-small-area-estimates-modelled-proportions-of-adults-aged-16-and-over-who-are-physically-active-and-physically-inactive-by-lower-layer-super-output-area-lsoa-2021-england-november-2023-24" title="Permanent link">&para;</a></h1>
+<h1 id="sport-england-active-lives-modelled-proportions-of-adults-aged-16-and-over-and-children-aged-5-to-16-who-are-physically-active-and-inactive-lower-layer-super-output-areas-lsoa-england-november-2023-24-children-2021-22">Sport England Active Lives: modelled proportions of adults aged 16 and over and children aged 5 to 16 who are physically active and inactive, lower layer super output areas (LSOA), England, November 2023-24 (children: 2021-22)<a class="headerlink" href="#sport-england-active-lives-modelled-proportions-of-adults-aged-16-and-over-and-children-aged-5-to-16-who-are-physically-active-and-inactive-lower-layer-super-output-areas-lsoa-england-november-2023-24-children-2021-22" title="Permanent link">&para;</a></h1>
 <p class="layer-short">Active Lives Small Area Estimates LSOA 2023-24</p>
 
 <p class="layer-table"><code>hth_sportengland_lsoa_active_lives_2023_24</code><button class="md-clipboard md-icon" data-clipboard-text="hth_sportengland_lsoa_active_lives_2023_24" title="Copy table name" aria-label="Copy table name" data-search-exclude></button></p>
@@ -7385,6 +7385,7 @@
 <ul>
 <li>Sport England, Active Lives small area estimates, adults, November 2023-24: workbook Small area estimates - adult MSOA and LSOA 23-24.xlsx (31,916,756 bytes, dated 1 December 2025 on its Notes sheet), sheets "Active LSOA" and "Inactive LSOA", downloaded 3 December 2026 from https://www.sportengland.org/research-and-data/tools/small-area-estimates.</li>
 <li>The two sheets are combined into one row per LSOA: each group's active estimate in an active_ column and its inactive estimate in an inactive_ column; codes, names, local authority and Active Partnership are identical on both sheets and kept once. Values copied as published; nothing recomputed or rounded.</li>
+<li>Sport England, Active Lives small area estimates, children and young people, academic year 2021-22: workbook Children and Young People small area estimates Nov 21-22.xlsx (20,816,011 bytes, dated January 2024 on its Notes sheet), sheets "CYP active LSOA" and "CYP less active LSOA", downloaded 9 December 2026 from https://www.sportengland.org/research-and-data/tools/small-area-estimates. Each group's estimate is in a cyp_active_ or cyp_less_active_ column ending _2021_22 (30 columns), matched on the area code. The workbook's own area name, local authority and Active Partnership columns are not carried (those from the adult workbook stay). Values copied as published; nothing recomputed or rounded.</li>
 </ul>
 <p class="sec-label"><strong>DOCUMENTATION</strong></p>
 <ul>
@@ -7404,11 +7405,14 @@
 <li>"These modelled estimates have been created using a multilevel regression and poststratification (MRP) analysis." (Notes sheet of the workbook)</li>
 <li>Inequalities groups (0, 1, 2 or more): breakdowns by "Sport England’s inequality metric" (Sport England, Small area estimates of physical activity: methods and FAQ). Sport England lists the Inequalities Metric's adult characteristics as "Disabled people and those with a long-term health condition", "Age 65 and over", "Lower socioeconomic groups (NS-SEC 6–8)", "Asian, Black, and Chinese adults", "Pregnant women and parents of children under one" and "Adults of Muslim faith" (Sport England, Inequalities Metric page).</li>
 <li>Disability: the small area files do not define it. The Active Lives Adult Survey asks about "physical or mental health conditions or illnesses that have lasted or are expected to last 12 months or more" and whether they "have a substantial effect on their ability to do normal daily activities" (Active Lives Survey 2023-24 Year 9 technical note).</li>
+<li>Children and young people: "Activity levels amongst children and young people in school years 1-11 (aged 5-16)"; active: "Rates of active (an average of 60 minutes or more a day)"; less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook). The guide calls the second measure "Physically Inactive : Proportion of children and young people averaging fewer than 30 minutes of moderate physical activity per day." (Sport England, Small area estimates of physical activity in England: a guide for data users, 3 September 2025)</li>
+<li>"These estimates include the activities of walking, cycling, dance, fitness activities, sporting activities, riding a scooter, and active play and informal activities." (Notes sheet of the children and young people workbook)</li>
+<li>Family affluence: "a rough analogue to NS SEC" (Sport England guide, section 5.2); the workbook does not define its bands. The group <code>Ethnicity na</code> is not defined.</li>
 </ul>
 <p class="sec-label"><strong>SCOPE</strong></p>
 <ul>
 <li>England only. 33,755 rows, one per LSOA 2021 in England; all codes match uk_baseline.adm_ons_lsoa_boundary_2021. The 1,917 Welsh LSOAs in that boundary have no estimate and are not loaded.</li>
-<li>Adults only. The children and young people estimates (academic year 2021-22) and the earlier adult editions (November 2021-22 and 2022-23) are not loaded.</li>
+<li>Adults (November 2023-24) and children and young people in school years 1 to 11 (academic year 2021-22, Sport England's only children and young people edition). The earlier adult editions (November 2021-22 and 2022-23) are not loaded.</li>
 </ul>
 <p class="sec-label"><strong>CRS</strong></p>
 <ul>
@@ -7430,6 +7434,11 @@
 <li>Some group estimates are empty, as published: Chinese 3,957 rows, Black 1,052, Other ethnic group 965, Asian (excl. Chinese) 149, Mixed 14, Aged 75+ 5 (the same rows on both sheets).</li>
 <li>The local authority columns use the codes from before April 2023 (for example Allerdale E07000026 is present). The workbook gives the Excel error "#N/A" as the LA code for the Isles of Scilly, so the field is empty here; its ONS local authority code is E06000053.</li>
 <li>Active Partnership is empty (the workbook shows the Excel error "#N/A") on every LSOA in Bristol, Kingston upon Hull, Herefordshire, the City of London and the Isles of Scilly (560 rows); the MSOA sheet gives an Active Partnership for Bristol, Kingston upon Hull and Herefordshire.</li>
+<li>Children and young people columns (cyp_…_2021_22) are for academic year 2021-22, two years before the adult figures (November 2023-24). Sport England has published no later children and young people estimates. Do not read the two as the same year.</li>
+<li>The children and young people columns come under the same Sport England terms as the adult figures: NOT CLEARED for commercial or client work (see LICENCE and the LICENCE NOT CLEARED caveat).</li>
+<li>"In terms of children and young people, there a more limited understanding of what contributes to activity. This makes it more difficult to model and so the resulting estimates should be considered with more caution." (Sport England, Small area estimates of physical activity: methods and FAQ) The guide adds that the children's model shows less geographic variation, "limiting their utility for highly localised decision-making by end users" (section 4.1.1).</li>
+<li>Children's "less active" means fewer than 30 minutes a day; the adults' "inactive" means fewer than 30 minutes a week. Active and less active do not add to 1.</li>
+<li>Some children and young people group estimates are empty, as published: Other ethnicity 10,416; Black 10,270; Asian 3,714; Mixed 418; Disability or LT Limiting Health Condition 97; White Other 40; White British 7 (the same rows on both sheets). "This happens where the poststratification frame - the data on how many people of each cross-section there are, which uses ONS population data - contains no people in this cross-section." (Notes sheet of the children and young people workbook)</li>
 </ul>
 <p class="sec-label"><strong>ENRICHMENT</strong></p>
 <ul>
@@ -7439,6 +7448,7 @@
 <p class="sec-label"><strong>LOADED INTO uk_baseline</strong></p>
 <ul>
 <li>Loaded by PNC, 3 December 2026.</li>
+<li>Children and young people columns (academic year 2021-22) added by PNC, 9 December 2026.</li>
 </ul>
 <h2 id="columns">Columns<a class="headerlink" href="#columns" title="Permanent link">&para;</a></h2>
 <table>
@@ -7729,6 +7739,156 @@
 <td><code>inactive_<wbr>inequalities_<wbr>2_<wbr>or_<wbr>more</code></td>
 <td><code>double precision</code></td>
 <td>Source field <code>2 or more inequalities</code> on sheet <code>Inactive LSOA</code>; modelled proportion of adults with two or more of the characteristics in Sport England's Inequalities Metric (see DEFINITIONS) who are inactive: "Rates of inactive (less than 30 minutes a week)" (Notes sheet of the workbook), November 2023-24, in moderate intensity equivalent minutes (a vigorous minute counts as two). Unit: "Proportion" (Sport England guide), stored 0 to 1 (the workbook displays it as a percentage). Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>overall_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Active overall</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>girl_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Girl</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Girl</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>boy_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Boy</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Boy</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>disability_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Disability or LT Limiting Health Condition</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Disability or LT Limiting Health Condition</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>no_<wbr>disability_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>No disability or LT Limiting Health Condition</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>No disability or LT Limiting Health Condition</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>asian_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Asian</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Asian</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>black_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Black</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Black</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>mixed_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Mixed</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Mixed</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>ethnicity_<wbr>na_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Ethnicity na</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Ethnicity na</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published. The workbook and Sport England's guides do not define the group <code>Ethnicity na</code> [UNDOCUMENTED].</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>other_<wbr>ethnicity_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Other ethnicity</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Other ethnicity</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>white_<wbr>british_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>White British</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>White British</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>white_<wbr>other_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>White Other</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>White Other</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>high_<wbr>family_<wbr>affluence_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>High family affluence</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>High family affluence</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>low_<wbr>family_<wbr>affluence_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Low family affluence</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Low family affluence</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>active_<wbr>medium_<wbr>family_<wbr>affluence_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Medium family affluence</code> on sheet <code>CYP active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Medium family affluence</code> who are active: "Rates of active (an average of 60 minutes or more a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>overall_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Less active overall</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>girl_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Girl</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Girl</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>boy_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Boy</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Boy</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>disability_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Disability or LT Limiting Health Condition</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Disability or LT Limiting Health Condition</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>no_<wbr>disability_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>No disability or LT Limiting Health Condition</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>No disability or LT Limiting Health Condition</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>asian_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Asian</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Asian</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>black_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Black</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Black</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>mixed_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Mixed</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Mixed</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>ethnicity_<wbr>na_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Ethnicity na</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Ethnicity na</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published. The workbook and Sport England's guides do not define the group <code>Ethnicity na</code> [UNDOCUMENTED].</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>other_<wbr>ethnicity_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Other ethnicity</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Other ethnicity</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>white_<wbr>british_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>White British</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>White British</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>white_<wbr>other_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>White Other</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>White Other</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>high_<wbr>family_<wbr>affluence_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>High family affluence</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>High family affluence</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>low_<wbr>family_<wbr>affluence_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Low family affluence</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Low family affluence</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
+</tr>
+<tr>
+<td><code>cyp_<wbr>less_<wbr>active_<wbr>medium_<wbr>family_<wbr>affluence_<wbr>2021_<wbr>22</code></td>
+<td><code>double precision</code></td>
+<td>Source field <code>Medium family affluence</code> on sheet <code>CYP less active LSOA</code>; modelled proportion of children and young people in school years 1 to 11 (aged 5 to 16) in the group <code>Medium family affluence</code> who are less active: "Rates of less active (less than an average of 30 minutes a day)" (Notes sheet of the children and young people workbook), academic year 2021-22. Unit: "Proportion" (Sport England guide), stored 0 to 1. Empty where no estimate is published.</td>
 </tr>
 <tr>
 <td><code>la_<wbr>name</code></td>

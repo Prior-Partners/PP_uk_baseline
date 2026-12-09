@@ -7382,7 +7382,8 @@
 <p><img src="../../maps/hou_mhclg_lad_traveller_caravan_count_jan2026.png" alt="Styling preview of hou_mhclg_lad_traveller_caravan_count_jan2026" loading="lazy" class="layer-map layer-map--day"><img src="../../maps/night/hou_mhclg_lad_traveller_caravan_count_jan2026.png" alt="Styling preview of hou_mhclg_lad_traveller_caravan_count_jan2026" loading="lazy" class="layer-map layer-map--night"></p>
 <p class="sec-label"><strong>SOURCE</strong></p>
 <ul>
-<li>Ministry of Housing, Communities and Local Government (MHCLG), "Count of Traveller Caravans and Travelling ShowPeople, January 2026, England", file Traveller_Caravan_Count_Live_Tables_January_2026.ods (published 2 July 2026), Live Table 1 (caravans by type of site, last six counts). Reshaped from one row per authority and count to one row per authority, with each count's nine values and its notes flag as columns (suffixes jan26, jul25, jan25, jul24, jan24, jul23). Values copied as published. Live Tables 2 (site list), 3 (Travelling Showpeople) and 4 (England totals) are in the G: download, not loaded.</li>
+<li>Ministry of Housing, Communities and Local Government (MHCLG), "Count of Traveller Caravans and Travelling ShowPeople, January 2026, England", file Traveller_Caravan_Count_Live_Tables_January_2026.ods (published 2 July 2026), Live Table 1 (caravans by type of site, last six counts). Reshaped from one row per authority and count to one row per authority, with each count's nine values and its notes flag as columns (suffixes jan26, jul25, jan25, jul24, jan24, jul23). Values copied as published. Live Tables 3 (Travelling Showpeople) and 4 (England totals) are in the G: download, not loaded.</li>
+<li>From 9 December 2026 also Live Table 2 (Traveller caravan sites provided by local authorities and private registered providers, July 2025, one row per site), added up by Prior + Partners into four columns per authority: number of sites, total pitches, total vacant pitches and caravan capacity (columns social_rented_…_jul25).</li>
 </ul>
 <p class="sec-label"><strong>DOCUMENTATION</strong></p>
 <ul>
@@ -7393,12 +7394,15 @@
 <ul>
 <li>Caravans are "all mobile homes, caravans, trailers and other living vehicles on Gypsy/Traveller sites and encampments, whether or not they meet the strict legal definition of a caravan" (technical notes).</li>
 <li>Unauthorised development: "sites on land owned by travellers for which planning permission had not been granted at the time of count"; unauthorised encampment: "sites on land not owned by travellers and which do not have planning permission" (technical notes).</li>
+<li>Pitch: "an area of land on a Gypsy and Traveller site normally occupied by one licensee family" (technical notes).</li>
+<li>Live Table 2 sites: "Previously referred to as local authority sites. Includes sites owned by Private Registered Providers" (Notes sheet, note 1).</li>
 <li>The count "does not cover the number of occupants residing in these caravans or caravan sites" (technical notes).</li>
 </ul>
 <p class="sec-label"><strong>SCOPE</strong></p>
 <ul>
 <li>England. 296 rows, one per local authority with housing responsibilities, using published codes matched to the May 2025 boundary; every English district in uk_baseline.adm_ons_lad_boundary_may2025.</li>
 <li>Counts on or around 22 January 2026 and the five previous counts (July 2025, January 2025, July 2024, January 2024, July 2023). From 2026 the count is annual (January only).</li>
+<li>Live Table 2: 276 sites in 150 authorities, as at July 2025 ("Table 2 was last updated in July 2025", cover sheet); it is not part of the January 2026 refresh.</li>
 </ul>
 <p class="sec-label"><strong>CRS</strong></p>
 <ul>
@@ -7414,6 +7418,8 @@
 <li>Notes flags per count (MHCLG): "[i]" imputed, "records have been carried forward from most recent submitted data"; "[k]" partly imputed; "[n]" long-term non-response, with authority-level values not reported (values empty, 26 authority-counts); "[r]" revised.</li>
 <li>England totals published by MHCLG include long-term non-responders not shown at authority level: the January 2026 district sum is 29,094 against the England figure of 29,402.</li>
 <li>Where a minor boundary change needed a new code, MHCLG uses the current code for every count (for example Barnsley and Sheffield).</li>
+<li>The four site columns (social_rented_…_jul25) are Prior + Partners' sums of MHCLG's site list, not figures MHCLG publishes per authority. Their England totals equal MHCLG's England row (276 sites, 4,528 pitches, 353 vacant, 7,001 caravan capacity). The 146 authorities with no site on the list carry 0.</li>
+<li>The site list is from July 2025, six months before the January 2026 caravan count.</li>
 </ul>
 <p class="sec-label"><strong>ENRICHMENT</strong></p>
 <ul>
@@ -7422,6 +7428,7 @@
 <p class="sec-label"><strong>LOADED INTO uk_baseline</strong></p>
 <ul>
 <li>Loaded by PNC, 2 November 2026.</li>
+<li>Socially rented site columns (Live Table 2, July 2025) added by PNC, 9 December 2026.</li>
 </ul>
 <h2 id="columns">Columns<a class="headerlink" href="#columns" title="Permanent link">&para;</a></h2>
 <table>
@@ -7752,6 +7759,26 @@
 <td><code>notes_<wbr>jul23</code></td>
 <td><code>text</code></td>
 <td>Source field <code>Notes</code> for the July 2023 count; MHCLG flag: [i] imputed, [k] partly imputed, [n] long-term non-response, with authority-level values not reported, [r] revised; empty = none.</td>
+</tr>
+<tr>
+<td><code>social_<wbr>rented_<wbr>sites_<wbr>jul25</code></td>
+<td><code>integer</code></td>
+<td>Number of sites listed for this authority in Live Table 2 (Traveller caravan sites provided by local authorities and private registered providers, July 2025), counted by Prior + Partners; 0 where the authority has no site on the list. Unit: sites.</td>
+</tr>
+<tr>
+<td><code>social_<wbr>rented_<wbr>pitches_<wbr>jul25</code></td>
+<td><code>integer</code></td>
+<td>Sum of source field <code>Total Number of Pitches</code> over this authority's sites in Live Table 2 (July 2025), added up by Prior + Partners; 0 where the authority has no site on the list. Unit: pitches.</td>
+</tr>
+<tr>
+<td><code>social_<wbr>rented_<wbr>vacant_<wbr>pitches_<wbr>jul25</code></td>
+<td><code>integer</code></td>
+<td>Sum of source field <code>Total vacant pitches</code> over this authority's sites in Live Table 2 (July 2025), added up by Prior + Partners; 0 where the authority has no site on the list. Unit: pitches.</td>
+</tr>
+<tr>
+<td><code>social_<wbr>rented_<wbr>caravan_<wbr>capacity_<wbr>jul25</code></td>
+<td><code>integer</code></td>
+<td>Sum of source field <code>Caravan Capacity</code> over this authority's sites in Live Table 2 (July 2025), added up by Prior + Partners; 0 where the authority has no site on the list. Unit: caravans.</td>
 </tr>
 <tr>
 <td><code>geom</code></td>

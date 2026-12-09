@@ -72,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ministry-of-housing-communities-and-local-government-mhclg-statutory-homelessness-detailed-local-authority-level-tables-a1-and-ta1-england-january-to-march-2026" class="md-skip">
+        <a href="#ministry-of-housing-communities-and-local-government-mhclg-statutory-homelessness-detailed-local-authority-level-tables-england-january-to-march-2026" class="md-skip">
           Skip to content
         </a>
       
@@ -7375,14 +7375,15 @@
 
 
 
-<h1 id="ministry-of-housing-communities-and-local-government-mhclg-statutory-homelessness-detailed-local-authority-level-tables-a1-and-ta1-england-january-to-march-2026">Ministry of Housing, Communities and Local Government (MHCLG) statutory homelessness, detailed local authority-level tables A1 and TA1, England, January to March 2026<a class="headerlink" href="#ministry-of-housing-communities-and-local-government-mhclg-statutory-homelessness-detailed-local-authority-level-tables-a1-and-ta1-england-january-to-march-2026" title="Permanent link">&para;</a></h1>
+<h1 id="ministry-of-housing-communities-and-local-government-mhclg-statutory-homelessness-detailed-local-authority-level-tables-england-january-to-march-2026">Ministry of Housing, Communities and Local Government (MHCLG) statutory homelessness, detailed local authority-level tables, England, January to March 2026<a class="headerlink" href="#ministry-of-housing-communities-and-local-government-mhclg-statutory-homelessness-detailed-local-authority-level-tables-england-january-to-march-2026" title="Permanent link">&para;</a></h1>
 <p class="layer-short">Statutory Homelessness Jan to Mar 2026</p>
 
 <p class="layer-table"><code>hou_mhclg_lad_statutory_homelessness_mar2026</code><button class="md-clipboard md-icon" data-clipboard-text="hou_mhclg_lad_statutory_homelessness_mar2026" title="Copy table name" aria-label="Copy table name" data-search-exclude></button></p>
 <p><img src="../../maps/hou_mhclg_lad_statutory_homelessness_mar2026.png" alt="Styling preview of hou_mhclg_lad_statutory_homelessness_mar2026" loading="lazy" class="layer-map layer-map--day"><img src="../../maps/night/hou_mhclg_lad_statutory_homelessness_mar2026.png" alt="Styling preview of hou_mhclg_lad_statutory_homelessness_mar2026" loading="lazy" class="layer-map layer-map--night"></p>
 <p class="sec-label"><strong>SOURCE</strong></p>
 <ul>
-<li>Ministry of Housing, Communities and Local Government (MHCLG), "Statutory homelessness: Detailed local authority-level tables, January to March 2026, England", file Statutory_Homelessness_Detailed_Local_Authority_Data_202603.ods (released 13 August 2026, status provisional). Sheets A1 (initial assessments of homelessness circumstances and needs, January to March 2026) and TA1 (households in temporary accommodation as at 31 March 2026) joined on district code into one row per district; the workbook contains 38 data tables; the 36 other data tables are in the G: download, not loaded. Values copied as published. Columns carry short names (TA1 columns start ta_); the source header is recorded in every column comment.</li>
+<li>Ministry of Housing, Communities and Local Government (MHCLG), "Statutory homelessness: Detailed local authority-level tables, January to March 2026, England", file Statutory_Homelessness_Detailed_Local_Authority_Data_202603.ods (released 13 August 2026, status provisional). Sheets A1 (initial assessments of homelessness circumstances and needs, January to March 2026) and TA1 (households in temporary accommodation as at 31 March 2026) joined on district code into one row per district. The workbook contains 38 data tables; the 33 other data tables are in the G: download, not loaded. Values copied as published. Columns carry short names (TA1 columns start ta_); the source header is recorded in every column comment.</li>
+<li>From 9 December 2026 also the columns for households with dependent children from A5R (households owed a relief duty by household composition, January to March 2026; columns start relief_duty_), TA4c (households with dependent children in temporary accommodation by type and length of time, as at 31 March 2026; columns start ta_children_) and TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition, as at 31 March 2026; columns start ta_other_la_). Totals already held are not carried twice: the A5R total equals relief_duty_owed, the TA9_HHTYPE total equals ta_duty_in_another_la, and the TA4c totals equal ta_households_with_children and the TA1 "with children" column of each accommodation type, in every district where both are published.</li>
 </ul>
 <p class="sec-label"><strong>DOCUMENTATION</strong></p>
 <ul>
@@ -7395,11 +7396,12 @@
 <li>The prevention duty is "aimed at preventing a household threatened with homelessness within 56 days from becoming homeless." (Definitions sheet)</li>
 <li>Temporary accommodation is "accommodation secured by a local housing authority under their statutory homelessness functions." (Definitions sheet)</li>
 <li>"Households with children are counted from birth of the child." (Definitions sheet)</li>
+<li>Out-of-area households (TA9_HHTYPE): "Households out of area may include households placed in temporary accommodation by their local authority as well as those recorded as duty owed but no accommodation secured. This means that total number of households out of area may be higher than the total households in temporary accommodation." (Notes sheet, note 36)</li>
 </ul>
 <p class="sec-label"><strong>SCOPE</strong></p>
 <ul>
 <li>England. 296 rows, one per local housing authority, using published codes matched to the May 2025 boundary; every English district in uk_baseline.adm_ons_lad_boundary_may2025.</li>
-<li>A1: assessments made January to March 2026. TA1: stock at 31 March 2026. Rates per thousand households use 2022-based household projections (note 5).</li>
+<li>A1 and A5R: assessments made January to March 2026. TA1, TA4c and TA9_HHTYPE: stock at 31 March 2026. Rates per thousand households use 2022-based household projections (note 5).</li>
 </ul>
 <p class="sec-label"><strong>CRS</strong></p>
 <ul>
@@ -7414,6 +7416,9 @@
 <li>County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.</li>
 <li>Provisional: "Data in each new release is provisional and subject to revision in future quarters." (cover sheet)</li>
 <li>Empty cells are MHCLG markers, never zero: "[c]" suppressed (388 cells) and "[x]" missing (344 cells). 8 districts made no A1 return and 12 no TA1 return this quarter.</li>
+<li>In the A5R, TA4c and TA9_HHTYPE columns added on 9 December 2026, empty cells are MHCLG markers too: "[c]" suppressed (1,731 cells) and "[x]" missing (483 cells).</li>
+<li>Length of time in temporary accommodation is published only within each type of accommodation (TA4c); MHCLG publishes no all-types length band, and none is added up here.</li>
+<li>TA4c alone gives Barnsley and Sheffield their earlier codes (E08000016, E08000019); its rows are matched here to E08000038 and E08000039, the codes MHCLG uses for the same two authorities on every other sheet loaded.</li>
 <li>The households-in-area column appears on both sheets with identical values; it is carried once.</li>
 <li>TA figures are attributed to the reporting authority and can include households accommodated outside its district; the district geometry does not locate their accommodation.</li>
 </ul>
@@ -7424,6 +7429,7 @@
 <p class="sec-label"><strong>LOADED INTO uk_baseline</strong></p>
 <ul>
 <li>Loaded by PNC, 2 November 2026.</li>
+<li>Columns from A5R, TA4c and TA9_HHTYPE (households with dependent children) added by PNC, 9 December 2026.</li>
 </ul>
 <h2 id="columns">Columns<a class="headerlink" href="#columns" title="Permanent link">&para;</a></h2>
 <table>
@@ -7504,6 +7510,41 @@
 <td><code>homeless_<wbr>per_<wbr>thousand</code></td>
 <td><code>double precision</code></td>
 <td>Source field <code>Households assessed as homeless \| (per thousand)</code> on sheet A1, assessments January to March 2026. Unit: "(per thousand)" households in the area. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>with_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households with dependent child or children \| Total</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>one_<wbr>adult_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Total</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>one_<wbr>adult_<wbr>children_<wbr>male</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Male</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>one_<wbr>adult_<wbr>children_<wbr>female</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Female</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>one_<wbr>adult_<wbr>children_<wbr>sex_<wbr>other</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Sex not known or other</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>two_<wbr>adults_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Two adults with dependent child or children</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>relief_<wbr>duty_<wbr>three_<wbr>plus_<wbr>adults_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Three or more adults with dependent child or children</code> on sheet A5R (households owed a relief duty by household composition), January to March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
 </tr>
 <tr>
 <td><code>ta_<wbr>households_<wbr>total</code></td>
@@ -7614,6 +7655,186 @@
 <td><code>ta_<wbr>no_<wbr>accommodation_<wbr>children</code></td>
 <td><code>integer</code></td>
 <td>Source field <code>Households in duty owed, no accommodation secured \| With children \| [note 37]</code> on sheet TA1, as at 31 March 2026. Unit: households with children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>bnb_<wbr>lt_<wbr>6m</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in B&amp;Bs including shared annexes \| Less than 6 months</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>bnb_<wbr>6m_<wbr>1y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in B&amp;Bs including shared annexes \| 6 months to 1 year</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>bnb_<wbr>1_<wbr>2y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in B&amp;Bs including shared annexes \| 1 to 2 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>bnb_<wbr>2_<wbr>5y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in B&amp;Bs including shared annexes \| 2 to 5 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>bnb_<wbr>5y_<wbr>plus</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in B&amp;Bs including shared annexes \| 5 or more years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>nightly_<wbr>paid_<wbr>lt_<wbr>6m</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in nightly paid, privately managed accommodation or self-contained \| Less than 6 months</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>nightly_<wbr>paid_<wbr>6m_<wbr>1y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in nightly paid, privately managed accommodation or self-contained \| 6 months to 1 year</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>nightly_<wbr>paid_<wbr>1_<wbr>2y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in nightly paid, privately managed accommodation or self-contained \| 1 to 2 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>nightly_<wbr>paid_<wbr>2_<wbr>5y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in nightly paid, privately managed accommodation or self-contained \| 2 to 5 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>nightly_<wbr>paid_<wbr>5y_<wbr>plus</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in nightly paid, privately managed accommodation or self-contained \| 5 or more years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>hostels_<wbr>lt_<wbr>6m</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in hostels \| Less than 6 months</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>hostels_<wbr>6m_<wbr>1y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in hostels \| 6 months to 1 year</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>hostels_<wbr>1_<wbr>2y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in hostels \| 1 to 2 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>hostels_<wbr>2_<wbr>5y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in hostels \| 2 to 5 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>hostels_<wbr>5y_<wbr>plus</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in hostels \| 5 or more years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>private_<wbr>sector_<wbr>lt_<wbr>6m</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in private sector accommodation \| Less than 6 months</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>private_<wbr>sector_<wbr>6m_<wbr>1y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in private sector accommodation \| 6 months to 1 year</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>private_<wbr>sector_<wbr>1_<wbr>2y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in private sector accommodation \| 1 to 2 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>private_<wbr>sector_<wbr>2_<wbr>5y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in private sector accommodation \| 2 to 5 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>private_<wbr>sector_<wbr>5y_<wbr>plus</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in private sector accommodation \| 5 or more years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>la_<wbr>ha_<wbr>stock_<wbr>lt_<wbr>6m</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in LA/HA stock \| Less than 6 months</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>la_<wbr>ha_<wbr>stock_<wbr>6m_<wbr>1y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in LA/HA stock \| 6 months to 1 year</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>la_<wbr>ha_<wbr>stock_<wbr>1_<wbr>2y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in LA/HA stock \| 1 to 2 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>la_<wbr>ha_<wbr>stock_<wbr>2_<wbr>5y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in LA/HA stock \| 2 to 5 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>la_<wbr>ha_<wbr>stock_<wbr>5y_<wbr>plus</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in LA/HA stock \| 5 or more years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>other_<wbr>lt_<wbr>6m</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in other TA \| Less than 6 months</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>other_<wbr>6m_<wbr>1y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in other TA \| 6 months to 1 year</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>other_<wbr>1_<wbr>2y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in other TA \| 1 to 2 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>other_<wbr>2_<wbr>5y</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in other TA \| 2 to 5 years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>children_<wbr>other_<wbr>5y_<wbr>plus</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households in other TA \| 5 or more years</code> on sheet TA4c (households with dependent children in temporary accommodation, by type of accommodation and length of time in it), as at 31 March 2026. Unit: households with dependent children. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>other_<wbr>la_<wbr>with_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Households with dependent child or children \| Total</code> on sheet TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition), as at 31 March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>other_<wbr>la_<wbr>one_<wbr>adult_<wbr>children_<wbr>male</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Male</code> on sheet TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition), as at 31 March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>other_<wbr>la_<wbr>one_<wbr>adult_<wbr>children_<wbr>female</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Female</code> on sheet TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition), as at 31 March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>other_<wbr>la_<wbr>one_<wbr>adult_<wbr>children_<wbr>sex_<wbr>other</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>One adult with dependent child or children \| Sex not known or other</code> on sheet TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition), as at 31 March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>other_<wbr>la_<wbr>two_<wbr>adults_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Two adults with dependent child or children</code> on sheet TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition), as at 31 March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
+</tr>
+<tr>
+<td><code>ta_<wbr>other_<wbr>la_<wbr>three_<wbr>plus_<wbr>adults_<wbr>children</code></td>
+<td><code>integer</code></td>
+<td>Source field <code>Three or more adults with dependent child or children</code> on sheet TA9_HHTYPE (households owed a temporary accommodation duty who are in another local authority area, by household composition), as at 31 March 2026. Unit: households. Empty where MHCLG marks [c] or [x].</td>
 </tr>
 <tr>
 <td><code>geom</code></td>

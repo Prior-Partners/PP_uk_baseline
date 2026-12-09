@@ -1,4 +1,4 @@
-# Office for Health Improvement and Disparities (OHID) Life expectancy at birth by sex for Middle Layer Super Output Areas (MSOA), England: 2019 to 2023
+# Office for Health Improvement and Disparities (OHID), Life Expectancy at Birth, Middle layer Super Output Areas (MSOA), 2019 to 2023
 
 <p class="layer-short">Life Expectancy 2023</p>
 
@@ -10,17 +10,15 @@
 **SOURCE**
 {: .sec-label }
 
-- Office for Health Improvement and Disparities (OHID), Department of Health and Social Care, via Fingertips Public Health Profiles. Indicator 93283. Numerator and denominator originate from Office for National Statistics (ONS) annual births and mortality extracts.
-- Boundary attributes (LAD May 2022, Region 2022) joined from ONS Open Geography Portal best-fit lookup.
-- Geometry inherited from uk_baseline.adm_ons_msoa_boundary_2021.
+- Office for Health Improvement and Disparities (OHID), Department of Health and Social Care, Fingertips public health profiles. Local health, public health data for small geographic areas (profile 143), area type "MSOA", downloaded 8 December 2026 (December 2026 update).
+- The same figures as uk_baseline.hth_ohid_msoa_local_health_dec2026, which also holds other Local Health indicators.
 
 **DOCUMENTATION**
 {: .sec-label }
 
-- Indicator data (API)     : https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93283&child_area_type_id=3&parent_area_type_id=15
-- Indicator metadata (API) : https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_indicator_id?indicator_ids=93283
-- Indicator profile page   : https://fingertips.phe.org.uk/profile/local-health/data#page/0/gid/1938133185/pat/15000/par/E92000001/ati/3/iid/93283/age/1/sex/4/cat/-1/ctp/-1/yrr/5/cid/4
-- MSOA21->LAD22->RGN22 LU  : https://geoportal.statistics.gov.uk/datasets/ons::msoa-2021-to-bua-to-lad-to-region-december-2022-best-fit-lookup-in-ew-v2/about
+- Profile                : https://fingertips.phe.org.uk/profile/local-health
+- Fingertips API         : https://fingertips.phe.org.uk/api
+- Indicator definitions  : the Definitions tab of the profile, and the indicator metadata file in the download
 
 **DEFINITIONS**
 {: .sec-label }
@@ -30,8 +28,8 @@
 **SCOPE**
 {: .sec-label }
 
-- England. 6,856 MSOAs (2021 boundary).
-- Time period: 2019 to 2023 (5-year pooled).
+- England. 6,856 Middle layer Super Output Areas (2021 boundary), one row each; geometry from uk_baseline.adm_ons_msoa_boundary_2021.
+- Period: 2019 to 2023. The figures held before (2019 to 2023, first version, from provisional populations) are kept in uk.archive_hth_ohid_msoa_life_expectancy_2019_23.
 
 **CRS**
 {: .sec-label }
@@ -41,14 +39,19 @@
 **LICENCE**
 {: .sec-label }
 
-- Open Government Licence v3.0, additionally constrained by Fingertips terms: "Non commercial use only. Any reuse of these data must carry the recognition of Crown Copyright and acknowledge the Office for National Statistics and the Office for Health Improvement and Disparities as the data source." (Fingertips indicator 93283 metadata, Data re-use)
+- Fingertips sets reuse terms for each indicator. No in-house or non-commercial limit is stated for these indicators.
+- 93283: "Please cite any use of this data as follows: Office for National Statistics (ONS), released 30 July 2026, ONS website, statistical bulletin, Health state life expectancy estimates for Middle layer Super Output Areas, England and Wales: 2019 to 2023" (Fingertips indicator metadata)
+- Fingertips asks users to cite: Office for Health Improvement and Disparities. Public health profiles. 2026 https://fingertips.phe.org.uk/ © Crown copyright 2026.
 
 **DATA QUALITY CAVEATS**
 {: .sec-label }
 
 - County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.
-- Suppression rule: "Life expectancy values have not been presented for areas where: the person-years in any given age interval is zero; the population is less than 5,000; there are no deaths in the 90 years and over age group; the number of deaths in an age group is greater than the population estimate for that age group; the confidence interval around the life expectancy value is greater than 20 years." (Fingertips indicator 93283 metadata, Disclosure control). Where suppression applies, the value columns are NULL and the corresponding *_value_note column carries the publisher's suppression text.
 - Boundary attributes (lad22cd, lad22nm, rgn22cd, rgn22nm) are LAD May 2022 / Region 2022 vintage. The April 2023 LAD reorganisations (creation of Cumberland, Westmorland and Furness, North Yorkshire UA, Somerset UA, and the Buckinghamshire merger) are not reflected. Region codes E12000001 to E12000009 are stable across vintages, so rgn22cd values would be identical if labelled rgn23cd or rgn24cd.
+- Fingertips revised this indicator on 1 December 2026: "These data have been replaced with final estimates for 2019 to 2023 produced by ONS." (Fingertips indicator metadata, Notes)
+- "Life expectancy values have not been presented for areas where an implausible life expectancy estimate was calculated." (same, Disclosure control). Empty for one MSOA (men).
+- 159 values carry the note "Interpret with caution" (`male_data_note`, `female_data_note`): ONS used estimated death rates or populations for them.
+- Suppressed, missing or unpublished values are empty, never a number such as -999.
 
 **ENRICHMENT**
 {: .sec-label }
@@ -59,14 +62,14 @@
 **LOADED INTO uk_baseline**
 {: .sec-label }
 
-- Loaded by PNC, 29 May 2026.
+- Loaded by PNC, 9 December 2026.
 
 
 ## Columns
 
 | Column | Type | Description / unit |
 |---|---|---|
-| `fid` | `bigint` |  |
+| `fid` | `bigint` | Row identifier made at load; not from Fingertips. |
 | `msoa21cd` | `text` | Source field `Area Code` from Fingertips (MSOA 2021 code). |
 | `msoa21nm` | `text` | Geometry attribute from uk_baseline.adm_ons_msoa_boundary_2021 (canonical MSOA 2021 name; Fingertips' Area Name records the LAD name instead). |
 | `geom` | `geometry(MultiPolygon,27700)` | Geometry from uk_baseline.adm_ons_msoa_boundary_2021. |

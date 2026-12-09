@@ -1,6 +1,6 @@
 site_name: UK Baseline data catalogue
 site_description: A guide to every layer in the uk_baseline database.
-copyright: Developed by the Digital Innovation team, Prior + Partners — last updated 08 December 2026
+copyright: Developed by the Digital Innovation team, Prior + Partners — last updated 09 December 2026
 theme:
   name: material
   custom_dir: overrides
@@ -234,7 +234,7 @@ nav:
     - "Alcohol Profile District 2026": HTH/hth_ohid_lad_alcohol_profile_dec2026.md
     - "Alcohol-specific Deaths District 2001-2024": HTH/hth_ons_lad_alcohol_specific_deaths_2001_2024.md
     - "Child and Maternal Health District 2026": HTH/hth_ohid_lad_child_maternal_health_dec2026.md
-    - "Childhood Obesity": HTH/hth_ohid_msoa_childhood_obesity_2024.md
+    - "Childhood Obesity": HTH/hth_ohid_msoa_childhood_obesity_2026.md
     - "Children and Young People Mental Health County 2026": HTH/hth_ohid_ctyua_children_mental_health_dec2026.md
     - "GP Practices": HTH/hth_nhs_gp_jan2026.md
     - "Life Expectancy 2020": HTH/hth_ohid_msoa_life_expectancy_2020.md

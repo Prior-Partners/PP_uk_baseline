@@ -60,6 +60,7 @@
 - Barnsley and Sheffield are published by Fingertips under E08000016 and E08000019; ctyua25cd carries their 2025 codes E08000038 and E08000039 (data manager's decision, 3 December 2026); area_code keeps Fingertips' codes.
 - 32 NHS Health Check values are over 100% (Fingertips note: "Value over 100% - see metadata for caveat"); loaded as published.
 - Invite uptake (91735): Fingertips publishes 0 in 35 cases where it gives no number of people invited, mostly in 2020/21 to 2022/23; loaded as published. Read them as "no invites", not as "nobody came".
+- Checks received (91734): Fingertips publishes 0 in 32 cases, 30 of them in 2020/21 to 2022/23 and two for the Isles of Scilly (2023/24, and 2025/26 with 0 of 648 eligible people); loaded as published.
 - Suppressed, missing or unpublished values are empty, never a number such as -999.
 - Fingertips writes a rate of 0 beside the notes "Value cannot be calculated as number of cases is too small" and "Value not published for data quality reasons" when it has no value. Those cells are empty here (data manager's decision, 7 December 2026): adult smoking 2025 (City of London).
 - For earlier years the former county's value is applied to the new unitary authority: North Yorkshire, Somerset, Buckinghamshire.

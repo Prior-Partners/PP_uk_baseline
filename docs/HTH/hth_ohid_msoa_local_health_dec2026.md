@@ -80,6 +80,7 @@
 - County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.
 - Emergency hospital admissions 2016/17 - 20/21 (93227, 93231, 93239): Fingertips has no values for the 179 MSOAs whose codes changed in 2021. Those cells are empty and nothing is estimated (data manager's decision, 8 December 2026).
 - Long-term benefit claimants 2024/25 (93098): Fingertips adds up monthly figures from which counts under 5 were removed. 3,354 MSOAs show 0 with a count of 0, kept as published (data manager's decision, 8 December 2026); a 0 can mean under 5 people each month, not necessarily nobody. The other figures run low too, because their small months were removed as well.
+- Benefit claimants 2024/25 (93097, 93098): 163 of the 179 MSOAs redrawn in 2021 have no figures in Fingertips. They are empty and nothing is estimated.
 - Suppressed, missing or unpublished values are empty, never a number such as -999.
 - Fingertips attaches a value note to 82,105 of the loaded values (for example "Value based on provisional population data", "Value derived from monthly figures where counts < 5 were suppressed, and all other counts rounded to the nearest 5"); the notes are in the download, not in this table.
 

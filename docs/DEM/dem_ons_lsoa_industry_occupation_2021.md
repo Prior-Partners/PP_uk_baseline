@@ -11,12 +11,16 @@
 {: .sec-label }
 
 - Office for National Statistics (ONS), Census 2021, England and Wales.
+- From 10 December 2026 also ONS Census 2021 TS063 Occupation, 10 categories (version 1; Nomis metadata ts063-2021-1.txt, issued 8 December 2022), from Nomis, downloaded 9 December 2026: bulk file census2021-ts063.zip (3,721,824 bytes; member census2021-ts063-lsoa.csv, counts) and the Nomis API dataset NM_2080_1 for LSOA 2021 (measures value and percent). Loaded: the counts and percentages of the 9 major groups of SOC 2020 and the total in employment (columns occ_…_count, occ_…_perc and total_occupation_pop_count). Counts and percentages as published; nothing recomputed or rounded. The bulk file and the API give the same count in every LSOA.
 
 **DOCUMENTATION**
 {: .sec-label }
 
 - ONS dataset (TS060, Industry) : https://www.ons.gov.uk/datasets/TS060/editions/2021/versions/1
 - ONS dataset (TS063, Occupation) : https://www.ons.gov.uk/datasets/TS063/editions/2021/versions/1
+- Nomis dataset (TS063) : https://www.nomisweb.co.uk/datasets/c2021ts063
+- Nomis bulk file : https://www.nomisweb.co.uk/output/census/2021/census2021-ts063.zip
+- Nomis API (NM_2080_1) : https://www.nomisweb.co.uk/api/v01/dataset/NM_2080_1.data.csv
 - SIC 2007 classification : https://onsdigital.github.io/dp-classification-tools/standard-industrial-classification/ONS_SIC_hierarchy_view.html
 - SOC 2020 classification : https://onsdigital.github.io/dp-classification-tools/standard-occupational-classification/ONS_SOC_hierarchy_view.html
 
@@ -25,12 +29,14 @@
 
 - "Industry: The industry in which a person aged 16 years and over works refers to the type of economic activity of their employer or business. Coded using the UK Standard Industrial Classification (SIC) 2007." (ONS Census 2021 Industry variable)
 - "Occupation: The occupation of a person aged 16 years and over describes the type of work they do. Coded using the UK Standard Occupational Classification (SOC) 2020." (ONS Census 2021 Occupation variable)
+- TS063: "It classifies people who were in employment between 15 March and 21 March 2021, by the SOC code that represents their current occupation." (Nomis metadata ts063-2021-1.txt)
 
 **SCOPE**
 {: .sec-label }
 
 - England and Wales.
 - Base population: usual residents aged 16+ in employment the week before Census Day.
+- Industry: 8 groups, by sex (TS060, loaded first). Occupation: the 9 major groups of SOC 2020 (TS063, added 10 December 2026).
 
 **CRS**
 {: .sec-label }
@@ -47,6 +53,9 @@
 
 - County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.
 - 9 geometries repaired on 23 September 2026 to meet the geometry validity rules: Stockport 006C (E01005866), Bristol 027B (E01014674), Thurrock 001C (E01015946), Dorset 008C (E01020541), Colchester 021C (E01021733), Wyre Forest 007C (E01032465), Swale 007G (E01032655), North Somerset 026D (E01032668), Chichester 012H (E01035327). Each outline touched itself at a single point, enclosing a void as part of the outer boundary; the void is now drawn as a separate hole. Areas are unchanged.
+- The occupation columns (TS063, added 10 December 2026) and the industry columns (loaded earlier) come from different loads: total_occupation_pop_count, TS063's published total, equals total_industry_pop_count in 5,961 of 35,672 LSOAs and is within 5 of it in 34,130. Use total_occupation_pop_count with the occupation columns and total_industry_pop_count with the industry columns.
+- TS063 percentages are as Nomis publishes them, rounded to one decimal place, so across the 9 groups they need not add to exactly 100.
+- "As Census 2021 was during a unique period of rapid change, take care when using this data for planning purposes." (Nomis metadata ts063-2021-1.txt, quality statement)
 
 **ENRICHMENT**
 {: .sec-label }
@@ -54,10 +63,17 @@
 - `sds_name` / `sds_group` — Spatial Development Strategy area and devolution status, a Prior + Partners categorisation over Ministry of Housing, Communities and Local Government (MHCLG) English devolution policy, joined at load on the row's Local Authority District 2025 code via uk.ref_lad25_ctyua25_sds_lu_jul2026.
 - `msoa21hclnm` — House of Commons Library readable MSOA name, joined at load on msoa21cd from House of Commons Library MSOA Names v2.3 (13 February 2026). Open Parliament Licence.
 
+**PLACE_PLUS EQUIVALENT**
+{: .sec-label }
+
+- dem_ons_lsoa21_census_industry_occupation_2021 (equal): the industry counts and percentages (8 groups, persons, female and male, with their totals), the 9 occupation counts and percentages, and total_employed_16_plus (here total_occupation_pop_count); same names, except our percentages end in _perc where place_plus's end in _percent and our occupation columns start occ_. Our occupation percentages are ONS's own, rounded to one decimal place; place_plus works its occupation percentages out from the counts (they agree to one decimal place).
+- dem_ons_lsoa21_census_occupation_2021 (equal): the 9 occupation counts and percentages and total_employed_16_plus, as above.
+
 **LOADED INTO uk_baseline**
 {: .sec-label }
 
 - Data: Census Day 21 March 2021.
+- TS063 occupation columns added by PNC, 10 December 2026.
 
 
 ## Columns
@@ -130,6 +146,25 @@
 | `finance_realestate_prof_admin_activity_male_perc` | `double precision` | Source field; percentage of "finance realestate prof admin activity male" in LSOA usual residents aged 16+ in employment. Unit: "percent (0 to 100)". |
 | `public_administration_education_health_male_perc` | `double precision` | Source field; percentage of "public administration education health male" in LSOA usual residents aged 16+ in employment. Unit: "percent (0 to 100)". |
 | `other_industries_male_perc` | `double precision` | Source field; percentage of "other industries male" in LSOA usual residents aged 16+ in employment. Unit: "percent (0 to 100)". |
+| `occ_managers_directors_senior_officials_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `1. Managers, directors and senior officials`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 1. Managers, directors and senior officials` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_professional_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `2. Professional occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 2. Professional occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_associate_professional_technical_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `3. Associate professional and technical occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 3. Associate professional and technical occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_administrative_secretarial_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `4. Administrative and secretarial occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 4. Administrative and secretarial occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_skilled_trades_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `5. Skilled trades occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 5. Skilled trades occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_caring_leisure_other_service_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `6. Caring, leisure and other service occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 6. Caring, leisure and other service occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_sales_customer_service_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `7. Sales and customer service occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 7. Sales and customer service occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_process_plant_machine_operatives_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `8. Process, plant and machine operatives`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 8. Process, plant and machine operatives` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_elementary_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `9. Elementary occupations`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): 9. Elementary occupations` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `total_occupation_pop_count` | `bigint` | ONS Census 2021 TS063 Occupation (current), category `Total: All usual residents aged 16 years and over in employment the week before the census`, measure `Value` (Nomis dataset NM_2080_1; the same figure as column `Occupation (current): Total: All usual residents aged 16 years and over in employment the week before the census` of the Nomis bulk file census2021-ts063-lsoa.csv): usual residents aged 16 and over in employment the week before the census, Census Day 21 March 2021. Unit: "Person" (TS063 metadata). |
+| `occ_managers_directors_senior_officials_perc` | `double precision` | ONS Census 2021 TS063, category `1. Managers, directors and senior officials`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_professional_perc` | `double precision` | ONS Census 2021 TS063, category `2. Professional occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_associate_professional_technical_perc` | `double precision` | ONS Census 2021 TS063, category `3. Associate professional and technical occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_administrative_secretarial_perc` | `double precision` | ONS Census 2021 TS063, category `4. Administrative and secretarial occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_skilled_trades_perc` | `double precision` | ONS Census 2021 TS063, category `5. Skilled trades occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_caring_leisure_other_service_perc` | `double precision` | ONS Census 2021 TS063, category `6. Caring, leisure and other service occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_sales_customer_service_perc` | `double precision` | ONS Census 2021 TS063, category `7. Sales and customer service occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_process_plant_machine_operatives_perc` | `double precision` | ONS Census 2021 TS063, category `8. Process, plant and machine operatives`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
+| `occ_elementary_perc` | `double precision` | ONS Census 2021 TS063, category `9. Elementary occupations`, measure `Percent` (Nomis dataset NM_2080_1): people in this major group as a percentage of usual residents aged 16 and over in employment in the LSOA, as published by Nomis, rounded to one decimal place. Unit: "percent (0 to 100)". |
 | `dominant_industry_group` | `text` | Derived during an earlier Prior + Partners loading pass; label of the modal category for this LSOA. |
 | `dominant_industry_group_female` | `text` | Added during an earlier Prior + Partners loading pass. Label of the modal industry group among female usual residents aged 16+ in employment in the LSOA. |
 | `dominant_industry_group_male` | `text` | Added during an earlier Prior + Partners loading pass. Label of the modal industry group among male usual residents aged 16+ in employment in the LSOA. |

@@ -7512,7 +7512,7 @@
 <ul>
 <li>County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.</li>
 <li>"Does not apply" means the response refers to households whose head was visiting or who otherwise fell outside the response frame.</li>
-<li>TEMPORARY COLUMNS, ORIGIN UNCONFIRMED: the six older columns ("No cars or vans in household", "1 or more cars or vans in household", "Does not apply", "No cars or vans in household _perc", "1 or more cars or vans in household _perc", "Does not apply _perc") are kept, values unchanged, so existing QGIS projects keep working, and will be removed in a later release once colleagues have moved to the TS045 columns. No ONS output available today reproduces them: their no-cars count equals TS045's in 14,205 of 35,672 LSOAs (largest gap 8 households), and their percentages are worked out from their own counts, not published. Use the TS045 columns for any new work, and never mix the two sets in one calculation.</li>
+<li>TEMPORARY COLUMNS, ORIGIN UNCONFIRMED: the six older columns ("No cars or vans in household", "1 or more cars or vans in household", "Does not apply", "No cars or vans in household _perc", "1 or more cars or vans in household _perc", "Does not apply _perc") are kept, values unchanged, so existing QGIS projects keep working, and will be removed in a later release once colleagues have moved to the TS045 columns. None of the three ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA; ONS's 3-category car or van availability table, for 500 sampled LSOAs) reproduces them, except that ONS's 3-category table also gives 0 for "Does not apply": their no-cars count equals TS045's in 14,205 of 35,672 LSOAs (largest gap 8 households), and their percentages are worked out from their own counts, not published. Use the TS045 columns for any new work, and never mix the two sets in one calculation.</li>
 <li>TS045 percentages are as Nomis publishes them, rounded to one decimal place, so across the bands they need not add to exactly 100.</li>
 </ul>
 <p class="sec-label"><strong>ENRICHMENT</strong></p>
@@ -7587,17 +7587,17 @@
 <tr>
 <td><code>1 or more cars or vans in household</code></td>
 <td><code>bigint</code></td>
-<td>Source field; count of households with 1 or more cars or vans in household. TEMPORARY, ORIGIN UNCONFIRMED: no ONS output available today reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 publishes 1, 2, and 3 or more cars or vans as separate columns; it has no '1 or more' figure, and adding the three bands would be a figure worked out by Prior + Partners). Marked 10 December 2026.</td>
+<td>Source field; count of households with 1 or more cars or vans in household. TEMPORARY, ORIGIN UNCONFIRMED: none of the three ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA; ONS's 3-category car or van availability table, for 500 sampled LSOAs) reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 publishes 1, 2, and 3 or more cars or vans as separate columns; it has no '1 or more' figure, and adding the three bands would be a figure worked out by Prior + Partners). Marked 10 December 2026.</td>
 </tr>
 <tr>
 <td><code>Does not apply</code></td>
 <td><code>bigint</code></td>
-<td>Source field; count of households where the question does not apply. TEMPORARY, ORIGIN UNCONFIRMED: no ONS output available today reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 has no such category; this column is 0 in every LSOA). Marked 10 December 2026.</td>
+<td>Source field; count of households where the question does not apply. TEMPORARY, ORIGIN UNCONFIRMED: ONS's own 3-category car or van availability table also gives 0 households in this category, in all 500 LSOAs sampled; the other two ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA) do not have it (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 has no such category; this column is 0 in every LSOA). Marked 10 December 2026.</td>
 </tr>
 <tr>
 <td><code>No cars or vans in household</code></td>
 <td><code>bigint</code></td>
-<td>Source field; count of households with no cars or vans in household. TEMPORARY, ORIGIN UNCONFIRMED: no ONS output available today reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (use no_cars_or_vans_in_household_count (TS045) instead). Marked 10 December 2026.</td>
+<td>Source field; count of households with no cars or vans in household. TEMPORARY, ORIGIN UNCONFIRMED: none of the three ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA; ONS's 3-category car or van availability table, for 500 sampled LSOAs) reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (use no_cars_or_vans_in_household_count (TS045) instead). Marked 10 December 2026.</td>
 </tr>
 <tr>
 <td><code>all_<wbr>households_<wbr>count</code></td>
@@ -7627,17 +7627,17 @@
 <tr>
 <td><code>1 or more cars or vans in household _perc</code></td>
 <td><code>double precision</code></td>
-<td>Source field; percentage of households with 1 or more cars or vans in household. Unit: "percent (0 to 100)". Note: column name has a trailing space before _perc. TEMPORARY, ORIGIN UNCONFIRMED: no ONS output available today reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 publishes 1, 2, and 3 or more cars or vans as separate columns; it has no '1 or more' figure, and adding the three bands would be a figure worked out by Prior + Partners). Marked 10 December 2026.</td>
+<td>Source field; percentage of households with 1 or more cars or vans in household. Unit: "percent (0 to 100)". Note: column name has a trailing space before _perc. TEMPORARY, ORIGIN UNCONFIRMED: none of the three ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA; ONS's 3-category car or van availability table, for 500 sampled LSOAs) reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 publishes 1, 2, and 3 or more cars or vans as separate columns; it has no '1 or more' figure, and adding the three bands would be a figure worked out by Prior + Partners). Marked 10 December 2026.</td>
 </tr>
 <tr>
 <td><code>Does not apply _perc</code></td>
 <td><code>double precision</code></td>
-<td>Source field; percentage of households where the question does not apply. Unit: "percent (0 to 100)". TEMPORARY, ORIGIN UNCONFIRMED: no ONS output available today reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 has no such category; this column is 0 in every LSOA). Marked 10 December 2026.</td>
+<td>Source field; percentage of households where the question does not apply. Unit: "percent (0 to 100)". TEMPORARY, ORIGIN UNCONFIRMED: ONS's own 3-category car or van availability table also gives 0 households in this category, in all 500 LSOAs sampled; the other two ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA) do not have it (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (TS045 has no such category; this column is 0 in every LSOA). Marked 10 December 2026.</td>
 </tr>
 <tr>
 <td><code>No cars or vans in household _perc</code></td>
 <td><code>double precision</code></td>
-<td>Source field; percentage of households with no cars or vans in household. Unit: "percent (0 to 100)". TEMPORARY, ORIGIN UNCONFIRMED: no ONS output available today reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (use no_cars_or_vans_in_household_perc (TS045) instead). Marked 10 December 2026.</td>
+<td>Source field; percentage of households with no cars or vans in household. Unit: "percent (0 to 100)". TEMPORARY, ORIGIN UNCONFIRMED: none of the three ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA; ONS's 3-category car or van availability table, for 500 sampled LSOAs) reproduces this column's figures (see DATA QUALITY CAVEATS). Kept unchanged so existing QGIS projects keep working; to be removed in a later release once colleagues have moved to the TS045 columns (use no_cars_or_vans_in_household_perc (TS045) instead). Marked 10 December 2026.</td>
 </tr>
 <tr>
 <td><code>no_<wbr>cars_<wbr>or_<wbr>vans_<wbr>in_<wbr>household_<wbr>perc</code></td>

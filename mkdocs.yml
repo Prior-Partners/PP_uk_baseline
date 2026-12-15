@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 219
+  layer_count: 220
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -76,6 +76,7 @@ nav:
     - "Named Places": BLT/blt_os_named_places.md
     - "POI": BLT/blt_geods_poi_sep2024.md
     - "Retail Centre": BLT/blt_geods_retail_centre_2022.md
+    - "Retail Centre Boundary 2025": BLT/blt_geods_retail_centre_boundaries_nov2025.md
   - "Community & Social Infrastructure (COM)":
     - COM/index.md
     - "OS Open Greenspace sport activity": COM/com_os_green_space_sport_activity_area.md

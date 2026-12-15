@@ -41,7 +41,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css?v=271158a4
 extra:
-  layer_count: 220
+  layer_count: 221
 nav:
   - "Home": index.md
   - "Administrative & Planning Boundaries (ADM)":
@@ -132,6 +132,7 @@ nav:
     - "Census 2021/22 Tenure of household (UK)": DEM/dem_geods_oa_tenure_2021_22.md
     - "Census 2021/22 Type of central heating in household (UK)": DEM/dem_geods_oa_central_heating_2021_22.md
     - "Census 2021/22 Year of arrival in the UK (UK)": DEM/dem_geods_oa_year_of_arrival_2021_22.md
+    - "Children in Low Income Families LSOA 2021-22 to 2024-25": DEM/dem_dwp_lsoa_children_low_income_families_2025.md
     - "Crime - Stop and search": DEM/dem_police_uk_stop_search_crime_monthly.md
     - "Crime - Street crime": DEM/dem_police_uk_street_crime_monthly.md
     - "Fuel Poverty 2023": DEM/dem_desnz_lsoa_fuel_poverty_2023.md

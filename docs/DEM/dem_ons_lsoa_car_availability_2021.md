@@ -66,6 +66,7 @@ TS045 (added 10 December 2026):
 - "Does not apply" means the response refers to households whose head was visiting or who otherwise fell outside the response frame.
 - TEMPORARY COLUMNS, ORIGIN UNCONFIRMED: the six older columns ("No cars or vans in household", "1 or more cars or vans in household", "Does not apply", "No cars or vans in household _perc", "1 or more cars or vans in household _perc", "Does not apply _perc") are kept, values unchanged, so existing QGIS projects keep working, and will be removed in a later release once colleagues have moved to the TS045 columns. None of the three ONS tables tested (TS045 at LSOA; TS045 at Output Area, added up to LSOA; ONS's 3-category car or van availability table, for 500 sampled LSOAs) reproduces them, except that ONS's 3-category table also gives 0 for "Does not apply": their no-cars count equals TS045's in 14,205 of 35,672 LSOAs (largest gap 8 households), and their percentages are worked out from their own counts, not published. Use the TS045 columns for any new work, and never mix the two sets in one calculation.
 - TS045 percentages are as Nomis publishes them, rounded to one decimal place, so across the bands they need not add to exactly 100.
+- 1 geometry replaced on 11 December 2026: Bristol 008E (E01014496). Its outline ran out into the Severn estuary (128.79 sqkm, against 7.39 sqkm for the same LSOA in uk_baseline.adm_ons_lsoa_boundary_2021); it is now the outline from that boundary layer. No other row changed.
 
 **ENRICHMENT**
 {: .sec-label }

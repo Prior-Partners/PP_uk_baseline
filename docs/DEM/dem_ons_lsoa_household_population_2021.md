@@ -46,6 +46,7 @@
 - County and Spatial Development Strategy columns are England and Wales only; rows elsewhere carry no county or SDS. Wales and the Isles of Scilly carry a county but no SDS. Rows with no Local Authority District code are NULL in all four columns.
 - Some columns are aggregations (sums of sub-category counts); refer to the column descriptions.
 - Population base may vary by column; refer to the column descriptions.
+- 1 geometry replaced on 11 December 2026: Bristol 008E (E01014496). Its outline ran out into the Severn estuary (128.79 sqkm, against 7.39 sqkm for the same LSOA in uk_baseline.adm_ons_lsoa_boundary_2021); it is now the outline from that boundary layer. 2021_households_per_ha recalculated from the new outline; no other row changed.
 
 **ENRICHMENT**
 {: .sec-label }

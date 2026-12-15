@@ -56,6 +56,7 @@
 - The occupation columns (TS063, added 10 December 2026) and the industry columns (loaded earlier) come from different loads: total_occupation_pop_count, TS063's published total, equals total_industry_pop_count in 5,961 of 35,672 LSOAs and is within 5 of it in 34,130. Use total_occupation_pop_count with the occupation columns and total_industry_pop_count with the industry columns.
 - TS063 percentages are as Nomis publishes them, rounded to one decimal place, so across the 9 groups they need not add to exactly 100.
 - "As Census 2021 was during a unique period of rapid change, take care when using this data for planning purposes." (Nomis metadata ts063-2021-1.txt, quality statement)
+- 1 geometry replaced on 11 December 2026: Bristol 008E (E01014496). Its outline ran out into the Severn estuary (128.79 sqkm, against 7.39 sqkm for the same LSOA in uk_baseline.adm_ons_lsoa_boundary_2021); it is now the outline from that boundary layer. area_ha recalculated from the new outline; no other row changed.
 
 **ENRICHMENT**
 {: .sec-label }

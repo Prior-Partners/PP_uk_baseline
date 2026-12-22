@@ -13,7 +13,6 @@
 - Department for Work and Pensions (DWP), Children in low income families: local area statistics 2022 to 2025, from Stat-Xplore.
 - Official Statistics, released 26 March 2026; downloaded 15 December 2026.
 - Stat-Xplore datasets BHC - Relative Low Income, BHC - Absolute Low Income and AHC - Relative Low Income (folder Children in Low Income Families): field National - Regional - LA - OAs (GB) at level Lower Layer Super Output Areas, by Year, every year published, no other breakdown. Files: cilif_bhc_relative_lsoa_gb_fye2022_2025.zip (371,404 bytes, MD5 04224F1EDBA9BDF680BFB8B09096CDBC; member cilif_bhc_relative_lsoa_gb_fye2022_2025.csv); cilif_bhc_absolute_lsoa_gb_fye2022_2025.zip (374,998 bytes, MD5 77FC6D9649B9A23D631062D6F77D515C; member cilif_bhc_absolute_lsoa_gb_fye2022_2025.csv); cilif_ahc_relative_lsoa_gb_fye2024_2025.zip (248,873 bytes, MD5 95441B4176C961EB3FAB69973D4F222D; member cilif_ahc_relative_lsoa_gb_fye2024_2025.csv).
-- Untouched copies: G:\0_Practice\06_Digital Innovation\20_Data sources\261215_DWP_Children_Low_Income_Families_FYE2025.
 - Counts copied as published; nothing derived. The LSOA name and the geometry come from the LSOA 2021 boundary.
 
 **DOCUMENTATION**
